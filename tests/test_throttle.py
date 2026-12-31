@@ -64,7 +64,7 @@ def test_goi_tu_cache_khong_tinh_vao_gioi_han(tmp_path, monkeypatch, caplog):
                 "symbol": ["vic"], "exchange": ["HOSE"], "type": ["stock"],
             })
 
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", SimpleNamespace(Listing=FakeListing))
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", SimpleNamespace(Listing=FakeListing))
 
     md.fetch_hose_universe()
     md.fetch_hose_universe()
@@ -144,7 +144,7 @@ def test_fetch_hose_universe_goi_throttle_dung_1_lan(tmp_path, monkeypatch):
         def symbols_by_exchange(self):
             return pd.DataFrame({"symbol": ["vic"], "exchange": ["HOSE"], "type": ["stock"]})
 
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", SimpleNamespace(Listing=FakeListing))
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", SimpleNamespace(Listing=FakeListing))
 
     md.fetch_hose_universe()
     assert so_lan["n"] == 1
@@ -162,7 +162,7 @@ def test_fetch_daily_goi_throttle_dung_1_lan_moi_request(tmp_path, monkeypatch):
         def history(self, start, end, interval):
             return raw
 
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", SimpleNamespace(Quote=FakeQuote))
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", SimpleNamespace(Quote=FakeQuote))
 
     md.fetch_daily("VIC", date(2026, 1, 1), date(2026, 1, 10))
     assert so_lan["n"] == 1, "1 lan goi mang that (cache mien) -> dung 1 lan throttle"
@@ -188,7 +188,7 @@ def test_fetch_shares_outstanding_goi_throttle_dung_1_lan_moi_lo(tmp_path, monke
                 "listing_listed_share": [1000] * len(symbols_list),
             })
 
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", SimpleNamespace(Trading=FakeTrading))
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", SimpleNamespace(Trading=FakeTrading))
 
     md.fetch_shares_outstanding(["A", "B", "C", "D", "E"])  # 5 ma, lo=2 -> 3 lo
     assert so_lan["n"] == 3
@@ -216,28 +216,8 @@ def test_fetch_lnst_goi_throttle_2_lan_khi_phai_roi_ve_bao_cao_nam(tmp_path, mon
         def income_statement(self, period, lang):
             return df_quy_rong if period == "quarter" else df_nam
 
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", SimpleNamespace(Finance=FakeFinance))
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", SimpleNamespace(Finance=FakeFinance))
 
     kq = md.fetch_lnst("FPT")
     assert kq is not None and kq["lnst_vnd"] == 123
     assert so_lan["n"] == 2, "Phai dem ca 2 lan goi API (quy that bai + nam thanh cong)"
-
-
-def test_vnstock_khong_con_retry_ngam_moi_lan_thu_deu_qua_throttle():
-    """Kiem tra fix nguyen nhan #2: tenacity.retry() ma vnstock dung da bi thay
-    the (o dau collectors/market_data.py) thanh 'chi thu dung 1 lan', de khong
-    con request nao am tham 'lot luoi' qua _throttle nhu truoc."""
-    import tenacity
-
-    dinh_nghia = tenacity.retry(stop=tenacity.stop_after_attempt(5))
-    # Ham gia luon nem loi - neu retry that su chi 1 lan thi chi bi goi 1 lan.
-    so_lan_goi = {"n": 0}
-
-    @dinh_nghia
-    def luon_loi():
-        so_lan_goi["n"] += 1
-        raise RuntimeError("gia lap loi mang")
-
-    with pytest.raises(tenacity.RetryError):
-        luon_loi()
-    assert so_lan_goi["n"] == 1, "tenacity.retry() phai da bi ep ve stop_after_attempt(1)"

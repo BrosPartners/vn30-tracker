@@ -1,4 +1,4 @@
-"""Adapter vnstock - tang duy nhat cham mang.
+"""Adapter du lieu thi truong (Vietcap) - tang duy nhat cham mang.
 
 Cache theo NGAY: file .cache/<key>-<YYYY-MM-DD>.json. Chay lai trong ngay thi
 khong goi mang, sang hom sau tu dong lay moi. Moi ham fetch tu sinh khoa cache
@@ -18,41 +18,8 @@ from pathlib import Path
 from typing import Any, Callable, Optional
 
 import pandas as pd
-import tenacity as _tenacity
 
 logger = logging.getLogger(__name__)
-
-# --- Tat retry NGAM cua vnstock (nguyen nhan #2 gay chet vi RateLimitExceeded) ---
-# Moi ham cham mang cua vnstock (Quote.history, Finance.income_statement,
-# Listing.symbols_by_exchange, Trading.price_board) duoc tu ban vnstock trang
-# tri bang @retry cua thu vien tenacity (Config.RETRIES=3, backoff mu). Retry
-# nay nam BEN TRONG vnstock, SAU luot kiem tra dieu tiet noi bo cua no (vnai) -
-# nghia la 1 lan goi "hop le" ve phia _throttle cua repo nay co the am tham phat
-# sinh toi 3 request THAT ra mang khi backend tra loi loi, nhung _throttle chi
-# dem duoc 1. Day chinh la duong request "lot luoi" gay chet o giay thu 70 du da
-# ha throttle xuong 25/phut.
-#
-# @retry cua vnstock "dong bang" gia tri Config.RETRIES ngay LUC MODULE
-# vnstock.api.* duoc import (vi no la tham so truyen vao decorator luc dinh
-# nghia ham, khong doc lai moi lan goi) - nen sua Config.RETRIES SAU KHI import
-# se khong co tac dung. Cach duy nhat kiem soat duoc la thay the ham
-# `tenacity.retry` NGAY TU DAY, TRUOC KHI vnstock duoc import lan dau (import
-# vnstock luon la lazy, o trong than cac ham goi_that() ben duoi) - collectors/
-# la tang duy nhat cham mang nen day chac chan la noi vnstock duoc cham toi dau
-# tien trong toan bo tien trinh.
-_retry_goc_cua_tenacity = _tenacity.retry  # giu lai ham goc TRUOC KHI thay the, tranh de quy
-
-
-def _tat_retry_ngam_cua_vnstock(*args, **kwargs):
-    """Thay ham tenacity.retry() ma vnstock dung: luon chi thu DUNG 1 lan.
-
-    Nho vay moi request that ra mang tuong ung dung 1 lan goi _throttle.cho_phep()
-    truoc do - dem dung, khong con request nao "lot luoi" qua retry ngam.
-    """
-    return _retry_goc_cua_tenacity(stop=_tenacity.stop_after_attempt(1))
-
-
-_tenacity.retry = _tat_retry_ngam_cua_vnstock
 
 CACHE_DIR = Path(__file__).resolve().parent.parent / ".cache"
 COT_CAN = ("time", "close", "volume")
@@ -236,7 +203,7 @@ def fetch_hose_universe() -> list[str]:
     """Toan bo co phieu niem yet HOSE (bo ETF, chung quyen, trai phieu). Co cache."""
 
     def goi_that() -> list[str]:
-        from vnstock import Listing
+        from collectors.vietcap import Listing
 
         _throttle.cho_phep()
         df = Listing().symbols_by_exchange()
@@ -261,7 +228,7 @@ def fetch_daily(symbol: str, start: date, end: date) -> pd.DataFrame:
     bat_bien = end < date.today()
 
     def goi_that() -> dict:
-        from vnstock import Quote
+        from collectors.vietcap import Quote
 
         _throttle.cho_phep()
         try:
@@ -334,7 +301,7 @@ def fetch_shares_outstanding(symbols: list[str]) -> dict[str, int]:
     key = f"shares-outstanding-{len(ma_sap_xep)}ma-{dau_vet}"
 
     def goi_that() -> dict[str, int]:
-        from vnstock import Trading
+        from collectors.vietcap import Trading
 
         out: dict[str, int] = {}
         for i in range(0, len(symbols), BATCH_SIZE_SHARES):
@@ -396,7 +363,7 @@ def fetch_current_market_cap(symbols: list[str]) -> dict[str, float]:
     key = f"current-market-cap-{len(ma_sap_xep)}ma-{dau_vet}"
 
     def goi_that() -> dict[str, float]:
-        from vnstock import Trading
+        from collectors.vietcap import Trading
 
         out: dict[str, float] = {}
         for i in range(0, len(symbols), BATCH_SIZE_SHARES):
@@ -506,7 +473,7 @@ def fetch_lnst(symbol: str, as_of: Optional[date] = None) -> Optional[dict]:
     key = f"lnst-{symbol}"
 
     def goi_that() -> Optional[dict]:
-        from vnstock import Finance
+        from collectors.vietcap import Finance
 
         # --- Uu tien: ban nien = Q1 + Q2 nam hien tai, tu bao cao quy ---
         _throttle.cho_phep()

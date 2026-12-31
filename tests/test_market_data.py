@@ -81,7 +81,7 @@ def test_fetch_hose_universe_dung_cache_lan_hai_khong_goi_lai(tmp_path, monkeypa
             })
 
     fake_vnstock = SimpleNamespace(Listing=FakeListing)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     kq1 = fetch_hose_universe()
     kq2 = fetch_hose_universe()
@@ -108,7 +108,7 @@ def test_fetch_daily_dung_cache_lan_hai_khong_goi_mang(tmp_path, monkeypatch):
             return raw
 
     fake_vnstock = SimpleNamespace(Quote=FakeQuote)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     df1 = fetch_daily("VIC", date(2026, 1, 1), date(2026, 1, 10))
     df2 = fetch_daily("VIC", date(2026, 1, 1), date(2026, 1, 10))
@@ -132,7 +132,7 @@ def test_fetch_daily_khoa_cache_gom_ca_symbol_start_end(tmp_path, monkeypatch):
             return raw
 
     fake_vnstock = SimpleNamespace(Quote=FakeQuote)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     fetch_daily("VIC", date(2026, 1, 1), date(2026, 1, 10))
     fetch_daily("VCB", date(2026, 1, 1), date(2026, 1, 10))
@@ -159,7 +159,7 @@ def test_fetch_shares_outstanding_khoa_theo_danh_sach_ma(tmp_path, monkeypatch):
             })
 
     fake_vnstock = SimpleNamespace(Trading=FakeTrading)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     kq1 = fetch_shares_outstanding(["VIC", "VCB"])
     kq2 = fetch_shares_outstanding(["VCB", "VIC"])  # thu tu khac, cung tap hop
@@ -192,7 +192,7 @@ def test_fetch_current_market_cap_tinh_dung_va_khoa_theo_danh_sach_ma(tmp_path, 
             })
 
     fake_vnstock = SimpleNamespace(Trading=FakeTrading)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     kq1 = fetch_current_market_cap(["VIC", "VCB"])
     assert kq1["VIC"] == 1000 * 100
@@ -221,7 +221,7 @@ def test_fetch_current_market_cap_roi_ve_ref_price_khi_chua_khop_lenh(tmp_path, 
             })
 
     fake_vnstock = SimpleNamespace(Trading=FakeTrading)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     kq = fetch_current_market_cap(["VIC"])
     assert kq["VIC"] == 1000 * 50
@@ -276,7 +276,7 @@ def test_fetch_shares_outstanding_log_ten_ma_khi_bo_vi_gia_tri_khong_hop_le(tmp_
             })
 
     fake_vnstock = SimpleNamespace(Trading=FakeTrading)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     with caplog.at_level(logging.WARNING):
         kq = fetch_shares_outstanding(["VIC", "VCB"])
@@ -298,7 +298,7 @@ def test_fetch_shares_outstanding_log_ma_thieu_trong_ket_qua(tmp_path, monkeypat
             })
 
     fake_vnstock = SimpleNamespace(Trading=FakeTrading)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     with caplog.at_level(logging.WARNING):
         fetch_shares_outstanding(["VIC", "VNM"])
@@ -316,7 +316,7 @@ def test_fetch_shares_outstanding_log_danh_sach_ma_khi_lo_loi(tmp_path, monkeypa
             raise RuntimeError("timeout")
 
     fake_vnstock = SimpleNamespace(Trading=FakeTrading)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     with caplog.at_level(logging.WARNING):
         fetch_shares_outstanding(["VIC", "VCB"])
@@ -384,7 +384,7 @@ def test_fetch_lnst_boc_dung_chi_tieu_attributable_to_parent_va_uu_tien_ban_nien
             return df_quy
 
     fake_vnstock = SimpleNamespace(Finance=FakeFinance)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     kq = md.fetch_lnst("FPT")
     assert kq is not None
@@ -414,7 +414,7 @@ def test_fetch_lnst_roi_ve_nam_gan_nhat_khi_thieu_du_ca_hai_quy(tmp_path, monkey
             return df_quy if period == "quarter" else df_nam
 
     fake_vnstock = SimpleNamespace(Finance=FakeFinance)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     kq = md.fetch_lnst("FPT")
     assert kq["lnst_vnd"] == 9_376_127_629_501
@@ -435,7 +435,7 @@ def test_fetch_lnst_thieu_chi_tieu_thi_tra_none(tmp_path, monkeypatch):
             return df_rong
 
     fake_vnstock = SimpleNamespace(Finance=FakeFinance)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     assert md.fetch_lnst("XYZ") is None
 
@@ -452,7 +452,7 @@ def test_fetch_lnst_loi_mang_thi_tra_none_khong_doan(tmp_path, monkeypatch):
             raise RuntimeError("mất mạng")
 
     fake_vnstock = SimpleNamespace(Finance=FakeFinance)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     assert md.fetch_lnst("XYZ") is None
 
@@ -474,7 +474,7 @@ def test_fetch_lnst_dung_cache_lan_hai_khong_goi_lai(tmp_path, monkeypatch):
             return df_quy_rong if period == "quarter" else df_nam
 
     fake_vnstock = SimpleNamespace(Finance=FakeFinance)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     kq1 = md.fetch_lnst("FPT")
     kq2 = md.fetch_lnst("FPT")
@@ -529,7 +529,7 @@ def test_fetch_daily_cua_so_qua_khu_dung_cache_bat_bien_khong_gan_ngay(tmp_path,
             return raw
 
     fake_vnstock = SimpleNamespace(Quote=FakeQuote)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     # end = 2026-01-10 < hom nay (2026-09-09) -> qua khu da chot -> cache bat bien
     fetch_daily("VIC", date(2026, 1, 1), date(2026, 1, 10))
@@ -558,7 +558,7 @@ def test_fetch_daily_cua_so_dang_song_van_cache_theo_ngay(tmp_path, monkeypatch)
             return raw
 
     fake_vnstock = SimpleNamespace(Quote=FakeQuote)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     fetch_daily("VIC", date(2026, 9, 1), date(2026, 9, 9))
     assert (tmp_path / "daily-VIC-2026-09-01-2026-09-09-2026-09-09.json").exists()
@@ -635,7 +635,7 @@ def test_fetch_daily_khong_cache_khi_goi_that_tra_ve_rong(tmp_path, monkeypatch)
             raise RuntimeError("Gia lap loi mang / rate-limit")
 
     fake_vnstock = SimpleNamespace(Quote=FakeQuoteLoi)
-    monkeypatch.setitem(__import__("sys").modules, "vnstock", fake_vnstock)
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap", fake_vnstock)
 
     df1 = fetch_daily("DGC", date(2025, 7, 8), date(2026, 7, 15))
     assert df1.empty
@@ -668,7 +668,7 @@ def test_fetch_lnst_boc_duoc_chi_tieu_cua_bo_bao_cao_bao_hiem(tmp_path, monkeypa
         def income_statement(self, period, lang):
             return df_quy
 
-    monkeypatch.setitem(__import__("sys").modules, "vnstock",
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap",
                         SimpleNamespace(Finance=FakeFinance))
 
     kq = md.fetch_lnst("BVH")
@@ -694,7 +694,7 @@ def test_fetch_lnst_uu_tien_chi_tieu_cong_ty_me_khi_co_ca_hai(tmp_path, monkeypa
         def income_statement(self, period, lang):
             return df_quy
 
-    monkeypatch.setitem(__import__("sys").modules, "vnstock",
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap",
                         SimpleNamespace(Finance=FakeFinance))
 
     assert md.fetch_lnst("FPT")["lnst_vnd"] == 15
@@ -713,7 +713,7 @@ def test_fetch_lnst_khong_cache_ket_qua_none(tmp_path, monkeypatch):
         def income_statement(self, period, lang):
             raise RuntimeError("API sập")
 
-    monkeypatch.setitem(__import__("sys").modules, "vnstock",
+    monkeypatch.setitem(__import__("sys").modules, "collectors.vietcap",
                         SimpleNamespace(Finance=FakeFinance))
 
     assert md.fetch_lnst("XYZ") is None

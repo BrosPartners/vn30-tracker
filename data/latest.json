@@ -1,55 +1,55 @@
 {
-  "as_of": "2026-09-24",
+  "as_of": "2026-12-31",
   "ky_review": "01/2027",
   "constituents": [
     "VIC",
-    "VCB",
     "VHM",
+    "VCB",
     "BID",
     "CTG",
     "TCB",
-    "HPG",
-    "GAS",
-    "MCH",
     "VPB",
+    "GAS",
+    "HPG",
     "MBB",
+    "MCH",
     "VPL",
-    "LPB",
-    "FPT",
     "HDB",
+    "LPB",
+    "BSR",
+    "STB",
     "GVR",
     "ACB",
+    "FPT",
     "VNM",
-    "STB",
     "MWG",
-    "BSR",
+    "TCX",
     "MSN",
     "VJC",
-    "TCX",
-    "SSI",
     "SHB",
+    "SSI",
     "VRE",
-    "SAB",
+    "VIB",
     "SSB",
-    "VIB"
+    "SAB"
   ],
   "reserve": [
     "VCK",
     "GEE",
-    "VPX",
     "PLX",
-    "VIX"
+    "BVH",
+    "MSB"
   ],
   "missing_data": [],
   "stocks": [
     {
       "symbol": "VIC",
       "gtvh_rank": 1,
-      "gtvh_ty": 1266338.7,
-      "gtvh_f_ty": 379901.6,
-      "gtgd_kl_ty": 671.8,
-      "klgd_kl": 4103784,
-      "turnover": 0.001768,
+      "gtvh_ty": 1578258.1,
+      "gtvh_f_ty": 473477.4,
+      "gtgd_kl_ty": 771.9,
+      "klgd_kl": 4061238,
+      "turnover": 0.00163,
       "free_float": 0.3,
       "free_float_rounded": 0.3,
       "in_previous_basket": true,
@@ -57,7 +57,7 @@
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "xác nhận thủ công",
-      "niem_yet_thang": 100,
+      "niem_yet_thang": 103,
       "ket_luan": "Trong rổ dự kiến",
       "hose_loai_khoi_vnallshare": false,
       "canh_bao": [
@@ -68,7 +68,7 @@
           "step": "eligibility",
           "rule_ref": "3.2",
           "passed": true,
-          "message": "Đã niêm yết 100 tháng",
+          "message": "Đã niêm yết 103 tháng",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -84,7 +84,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.177%",
+          "message": "Turnover 0.163%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -92,71 +92,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 4.103.784 cp và GTGD 672 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "VCB",
-      "gtvh_rank": 2,
-      "gtvh_ty": 508541.3,
-      "gtvh_f_ty": 55939.5,
-      "gtgd_kl_ty": 379.3,
-      "klgd_kl": 6057322,
-      "turnover": 0.006781,
-      "free_float": 0.11,
-      "free_float_rounded": 0.11,
-      "in_previous_basket": true,
-      "lnst_ty": 23998.8,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "xác nhận thủ công",
-      "niem_yet_thang": 119,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã niêm yết 119 tháng",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 11%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.678%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 6.057.322 cp và GTGD 379 tỷ/phiên",
+          "message": "KLGD 4.061.238 cp và GTGD 772 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -172,12 +108,12 @@
     },
     {
       "symbol": "VHM",
-      "gtvh_rank": 3,
-      "gtvh_ty": 492739.2,
-      "gtvh_f_ty": 147821.8,
-      "gtgd_kl_ty": 357.5,
-      "klgd_kl": 5810918,
-      "turnover": 0.002418,
+      "gtvh_rank": 2,
+      "gtvh_ty": 521031.0,
+      "gtvh_f_ty": 156309.3,
+      "gtgd_kl_ty": 397.3,
+      "klgd_kl": 6200767,
+      "turnover": 0.002541,
       "free_float": 0.3,
       "free_float_rounded": 0.3,
       "in_previous_basket": true,
@@ -185,7 +121,7 @@
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "xác nhận thủ công",
-      "niem_yet_thang": 88,
+      "niem_yet_thang": 91,
       "ket_luan": "Trong rổ dự kiến",
       "hose_loai_khoi_vnallshare": false,
       "canh_bao": [
@@ -196,7 +132,7 @@
           "step": "eligibility",
           "rule_ref": "3.2",
           "passed": true,
-          "message": "Đã niêm yết 88 tháng",
+          "message": "Đã niêm yết 91 tháng",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -212,7 +148,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.242%",
+          "message": "Turnover 0.254%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -220,7 +156,71 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 5.810.918 cp và GTGD 357 tỷ/phiên",
+          "message": "KLGD 6.200.767 cp và GTGD 397 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VCB",
+      "gtvh_rank": 3,
+      "gtvh_ty": 489492.2,
+      "gtvh_f_ty": 53844.1,
+      "gtgd_kl_ty": 346.2,
+      "klgd_kl": 5725562,
+      "turnover": 0.00643,
+      "free_float": 0.11,
+      "free_float_rounded": 0.11,
+      "in_previous_basket": true,
+      "lnst_ty": 23998.8,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 122,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 122 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 11%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.643%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 5.725.562 cp và GTGD 346 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -237,11 +237,11 @@
     {
       "symbol": "BID",
       "gtvh_rank": 4,
-      "gtvh_ty": 296310.6,
-      "gtvh_f_ty": 17778.6,
-      "gtgd_kl_ty": 223.0,
-      "klgd_kl": 5654358,
-      "turnover": 0.012543,
+      "gtvh_ty": 287618.6,
+      "gtvh_f_ty": 17257.1,
+      "gtgd_kl_ty": 174.4,
+      "klgd_kl": 5310022,
+      "turnover": 0.010105,
       "free_float": 0.06,
       "free_float_rounded": 0.06,
       "in_previous_basket": true,
@@ -268,7 +268,7 @@
           "step": "free_float",
           "rule_ref": "3.3.3",
           "passed": true,
-          "message": "Free float 6% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 17.779 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
+          "message": "Free float 6% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 17.257 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -276,7 +276,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 1.254%",
+          "message": "Turnover 1.010%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -284,7 +284,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 5.654.358 cp và GTGD 223 tỷ/phiên",
+          "message": "KLGD 5.310.022 cp và GTGD 174 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -301,11 +301,11 @@
     {
       "symbol": "CTG",
       "gtvh_rank": 5,
-      "gtvh_ty": 264969.2,
-      "gtvh_f_ty": 39745.4,
-      "gtgd_kl_ty": 324.7,
-      "klgd_kl": 9303930,
-      "turnover": 0.00817,
+      "gtvh_ty": 255767.9,
+      "gtvh_f_ty": 38365.2,
+      "gtgd_kl_ty": 293.2,
+      "klgd_kl": 8549982,
+      "turnover": 0.007642,
       "free_float": 0.15,
       "free_float_rounded": 0.15,
       "in_previous_basket": true,
@@ -340,7 +340,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.817%",
+          "message": "Turnover 0.764%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -348,7 +348,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 9.303.930 cp và GTGD 325 tỷ/phiên",
+          "message": "KLGD 8.549.982 cp và GTGD 293 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -365,11 +365,11 @@
     {
       "symbol": "TCB",
       "gtvh_rank": 6,
-      "gtvh_ty": 235798.7,
-      "gtvh_f_ty": 129689.3,
-      "gtgd_kl_ty": 450.9,
-      "klgd_kl": 13278871,
-      "turnover": 0.003477,
+      "gtvh_ty": 227368.2,
+      "gtvh_f_ty": 125052.5,
+      "gtgd_kl_ty": 263.7,
+      "klgd_kl": 12231752,
+      "turnover": 0.002109,
       "free_float": 0.55,
       "free_float_rounded": 0.55,
       "in_previous_basket": true,
@@ -404,7 +404,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.348%",
+          "message": "Turnover 0.211%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -412,199 +412,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 13.278.871 cp và GTGD 451 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "HPG",
-      "gtvh_rank": 7,
-      "gtvh_ty": 200723.8,
-      "gtvh_f_ty": 120434.3,
-      "gtgd_kl_ty": 807.0,
-      "klgd_kl": 33414752,
-      "turnover": 0.0067,
-      "free_float": 0.6,
-      "free_float_rounded": 0.6,
-      "in_previous_basket": true,
-      "lnst_ty": 15365.0,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 60%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.670%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 33.414.752 cp và GTGD 807 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "GAS",
-      "gtvh_rank": 8,
-      "gtvh_ty": 184267.6,
-      "gtvh_f_ty": 9213.4,
-      "gtgd_kl_ty": 136.8,
-      "klgd_kl": 1669953,
-      "turnover": 0.014846,
-      "free_float": 0.05,
-      "free_float_rounded": 0.05,
-      "in_previous_basket": true,
-      "lnst_ty": 8804.7,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "xác nhận thủ công",
-      "niem_yet_thang": 172,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã niêm yết 172 tháng",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 5% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 9.213 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 1.485%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 1.669.953 cp và GTGD 137 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "MCH",
-      "gtvh_rank": 9,
-      "gtvh_ty": 180498.0,
-      "gtvh_f_ty": 36099.6,
-      "gtgd_kl_ty": 50.1,
-      "klgd_kl": 366877,
-      "turnover": 0.001387,
-      "free_float": 0.2,
-      "free_float_rounded": 0.2,
-      "in_previous_basket": true,
-      "lnst_ty": 3249.0,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "xác nhận thủ công",
-      "niem_yet_thang": 9,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã niêm yết 9 tháng",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 20%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.139%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 366.877 cp và GTGD 50 tỷ/phiên",
+          "message": "KLGD 12.231.752 cp và GTGD 264 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -620,12 +428,12 @@
     },
     {
       "symbol": "VPB",
-      "gtvh_rank": 10,
-      "gtvh_ty": 174209.2,
-      "gtvh_f_ty": 95815.1,
-      "gtgd_kl_ty": 495.5,
-      "klgd_kl": 21696137,
-      "turnover": 0.005172,
+      "gtvh_rank": 7,
+      "gtvh_ty": 213170.9,
+      "gtvh_f_ty": 117244.0,
+      "gtgd_kl_ty": 351.1,
+      "klgd_kl": 16318541,
+      "turnover": 0.002995,
       "free_float": 0.55,
       "free_float_rounded": 0.55,
       "in_previous_basket": true,
@@ -660,7 +468,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.517%",
+          "message": "Turnover 0.299%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -668,7 +476,135 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 21.696.137 cp và GTGD 496 tỷ/phiên",
+          "message": "KLGD 16.318.541 cp và GTGD 351 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "GAS",
+      "gtvh_rank": 8,
+      "gtvh_ty": 195765.1,
+      "gtvh_f_ty": 9788.3,
+      "gtgd_kl_ty": 152.0,
+      "klgd_kl": 1823270,
+      "turnover": 0.015526,
+      "free_float": 0.05,
+      "free_float_rounded": 0.05,
+      "in_previous_basket": true,
+      "lnst_ty": 8804.7,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 175,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 175 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 5% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 9.788 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.553%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 1.823.270 cp và GTGD 152 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "HPG",
+      "gtvh_rank": 9,
+      "gtvh_ty": 190283.7,
+      "gtvh_f_ty": 114170.2,
+      "gtgd_kl_ty": 550.7,
+      "klgd_kl": 23824847,
+      "turnover": 0.004823,
+      "free_float": 0.6,
+      "free_float_rounded": 0.6,
+      "in_previous_basket": true,
+      "lnst_ty": 15365.0,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 60%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.482%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 23.824.847 cp và GTGD 551 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -684,12 +620,12 @@
     },
     {
       "symbol": "MBB",
-      "gtvh_rank": 11,
-      "gtvh_ty": 165519.5,
-      "gtvh_f_ty": 82759.7,
-      "gtgd_kl_ty": 435.9,
-      "klgd_kl": 20718933,
-      "turnover": 0.005267,
+      "gtvh_rank": 10,
+      "gtvh_ty": 186550.2,
+      "gtvh_f_ty": 93275.1,
+      "gtgd_kl_ty": 313.8,
+      "klgd_kl": 15268607,
+      "turnover": 0.003364,
       "free_float": 0.5,
       "free_float_rounded": 0.5,
       "in_previous_basket": true,
@@ -724,7 +660,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.527%",
+          "message": "Turnover 0.336%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -732,7 +668,71 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 20.718.933 cp và GTGD 436 tỷ/phiên",
+          "message": "KLGD 15.268.607 cp và GTGD 314 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "MCH",
+      "gtvh_rank": 11,
+      "gtvh_ty": 181562.7,
+      "gtvh_f_ty": 36312.5,
+      "gtgd_kl_ty": 45.5,
+      "klgd_kl": 325795,
+      "turnover": 0.001253,
+      "free_float": 0.2,
+      "free_float_rounded": 0.2,
+      "in_previous_basket": true,
+      "lnst_ty": 3249.0,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 12,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 12 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 20%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.125%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 325.795 cp và GTGD 45 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -749,11 +749,11 @@
     {
       "symbol": "VPL",
       "gtvh_rank": 12,
-      "gtvh_ty": 151013.9,
-      "gtvh_f_ty": 22652.1,
-      "gtgd_kl_ty": 57.9,
-      "klgd_kl": 687764,
-      "turnover": 0.002556,
+      "gtvh_ty": 154577.5,
+      "gtvh_f_ty": 23186.6,
+      "gtgd_kl_ty": 63.5,
+      "klgd_kl": 734831,
+      "turnover": 0.002738,
       "free_float": 0.15,
       "free_float_rounded": 0.15,
       "in_previous_basket": true,
@@ -788,7 +788,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.256%",
+          "message": "Turnover 0.274%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -796,135 +796,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 687.764 cp và GTGD 58 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "LPB",
-      "gtvh_rank": 13,
-      "gtvh_ty": 137000.2,
-      "gtvh_f_ty": 123300.2,
-      "gtgd_kl_ty": 96.8,
-      "klgd_kl": 2116613,
-      "turnover": 0.000785,
-      "free_float": 0.9,
-      "free_float_rounded": 0.9,
-      "in_previous_basket": true,
-      "lnst_ty": 4799.9,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 90%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.078%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 2.116.613 cp và GTGD 97 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "FPT",
-      "gtvh_rank": 14,
-      "gtvh_ty": 130531.7,
-      "gtvh_f_ty": 110952.0,
-      "gtgd_kl_ty": 628.0,
-      "klgd_kl": 8023167,
-      "turnover": 0.00566,
-      "free_float": 0.85,
-      "free_float_rounded": 0.85,
-      "in_previous_basket": true,
-      "lnst_ty": 5055.0,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 85%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.566%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 8.023.167 cp và GTGD 628 tỷ/phiên",
+          "message": "KLGD 734.831 cp và GTGD 63 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -940,12 +812,12 @@
     },
     {
       "symbol": "HDB",
-      "gtvh_rank": 15,
-      "gtvh_ty": 130102.0,
-      "gtvh_f_ty": 104081.6,
-      "gtgd_kl_ty": 344.3,
-      "klgd_kl": 13200910,
-      "turnover": 0.003308,
+      "gtvh_rank": 13,
+      "gtvh_ty": 135649.3,
+      "gtvh_f_ty": 108519.4,
+      "gtgd_kl_ty": 277.4,
+      "klgd_kl": 13174061,
+      "turnover": 0.002556,
       "free_float": 0.8,
       "free_float_rounded": 0.8,
       "in_previous_basket": true,
@@ -980,7 +852,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.331%",
+          "message": "Turnover 0.256%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -988,7 +860,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 13.200.910 cp và GTGD 344 tỷ/phiên",
+          "message": "KLGD 13.174.061 cp và GTGD 277 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1003,81 +875,17 @@
       ]
     },
     {
-      "symbol": "GVR",
-      "gtvh_rank": 16,
-      "gtvh_ty": 126293.1,
-      "gtvh_f_ty": 5051.7,
-      "gtgd_kl_ty": 110.3,
-      "klgd_kl": 3338322,
-      "turnover": 0.021838,
-      "free_float": 0.04,
-      "free_float_rounded": 0.04,
+      "symbol": "LPB",
+      "gtvh_rank": 14,
+      "gtvh_ty": 129841.7,
+      "gtvh_f_ty": 116857.5,
+      "gtgd_kl_ty": 80.2,
+      "klgd_kl": 1830958,
+      "turnover": 0.000686,
+      "free_float": 0.9,
+      "free_float_rounded": 0.9,
       "in_previous_basket": true,
-      "lnst_ty": 4413.9,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "xác nhận thủ công",
-      "niem_yet_thang": 78,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã niêm yết 78 tháng",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 4% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 5.052 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 2.184%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 3.338.322 cp và GTGD 110 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "ACB",
-      "gtvh_rank": 17,
-      "gtvh_ty": 124827.7,
-      "gtvh_f_ty": 106103.5,
-      "gtgd_kl_ty": 283.4,
-      "klgd_kl": 13095052,
-      "turnover": 0.002671,
-      "free_float": 0.85,
-      "free_float_rounded": 0.85,
-      "in_previous_basket": true,
-      "lnst_ty": 8612.9,
+      "lnst_ty": 4799.9,
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
@@ -1100,7 +908,7 @@
           "step": "free_float",
           "rule_ref": "3.3.3",
           "passed": true,
-          "message": "Free float 85%",
+          "message": "Free float 90%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1108,7 +916,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.267%",
+          "message": "Turnover 0.069%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1116,7 +924,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 13.095.052 cp và GTGD 283 tỷ/phiên",
+          "message": "KLGD 1.830.958 cp và GTGD 80 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1131,17 +939,17 @@
       ]
     },
     {
-      "symbol": "VNM",
-      "gtvh_rank": 18,
-      "gtvh_ty": 124700.2,
-      "gtvh_f_ty": 49880.1,
-      "gtgd_kl_ty": 258.3,
-      "klgd_kl": 4260207,
-      "turnover": 0.005178,
-      "free_float": 0.4,
-      "free_float_rounded": 0.4,
+      "symbol": "BSR",
+      "gtvh_rank": 15,
+      "gtvh_ty": 129594.4,
+      "gtvh_f_ty": 10367.6,
+      "gtgd_kl_ty": 332.3,
+      "klgd_kl": 13053754,
+      "turnover": 0.032051,
+      "free_float": 0.08,
+      "free_float_rounded": 0.08,
       "in_previous_basket": true,
-      "lnst_ty": 5595.8,
+      "lnst_ty": 15930.8,
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
@@ -1164,7 +972,7 @@
           "step": "free_float",
           "rule_ref": "3.3.3",
           "passed": true,
-          "message": "Free float 40%",
+          "message": "Free float 8% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 10.368 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1172,7 +980,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.518%",
+          "message": "Turnover 3.205%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1180,7 +988,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 4.260.207 cp và GTGD 258 tỷ/phiên",
+          "message": "KLGD 13.053.754 cp và GTGD 332 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1196,12 +1004,12 @@
     },
     {
       "symbol": "STB",
-      "gtvh_rank": 19,
-      "gtvh_ty": 119531.8,
-      "gtvh_f_ty": 113555.2,
-      "gtgd_kl_ty": 441.4,
-      "klgd_kl": 7353179,
-      "turnover": 0.003887,
+      "gtvh_rank": 16,
+      "gtvh_ty": 128360.1,
+      "gtvh_f_ty": 121942.1,
+      "gtgd_kl_ty": 404.7,
+      "klgd_kl": 6368892,
+      "turnover": 0.003319,
       "free_float": 0.95,
       "free_float_rounded": 0.95,
       "in_previous_basket": true,
@@ -1236,7 +1044,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.389%",
+          "message": "Turnover 0.332%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1244,7 +1052,263 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 7.353.179 cp và GTGD 441 tỷ/phiên",
+          "message": "KLGD 6.368.892 cp và GTGD 405 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "GVR",
+      "gtvh_rank": 17,
+      "gtvh_ty": 127886.0,
+      "gtvh_f_ty": 5115.4,
+      "gtgd_kl_ty": 103.5,
+      "klgd_kl": 3077608,
+      "turnover": 0.020232,
+      "free_float": 0.04,
+      "free_float_rounded": 0.04,
+      "in_previous_basket": true,
+      "lnst_ty": 4413.9,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 81,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 81 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 4% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 5.115 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 2.023%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 3.077.608 cp và GTGD 103 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "ACB",
+      "gtvh_rank": 18,
+      "gtvh_ty": 121961.8,
+      "gtvh_f_ty": 103667.5,
+      "gtgd_kl_ty": 236.3,
+      "klgd_kl": 11262947,
+      "turnover": 0.002279,
+      "free_float": 0.85,
+      "free_float_rounded": 0.85,
+      "in_previous_basket": true,
+      "lnst_ty": 8612.9,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 85%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.228%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 11.262.947 cp và GTGD 236 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "FPT",
+      "gtvh_rank": 19,
+      "gtvh_ty": 121451.4,
+      "gtvh_f_ty": 103233.7,
+      "gtgd_kl_ty": 557.9,
+      "klgd_kl": 8293469,
+      "turnover": 0.005405,
+      "free_float": 0.85,
+      "free_float_rounded": 0.85,
+      "in_previous_basket": true,
+      "lnst_ty": 5055.0,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 85%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.540%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 8.293.469 cp và GTGD 558 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VNM",
+      "gtvh_rank": 20,
+      "gtvh_ty": 115768.8,
+      "gtvh_f_ty": 46307.5,
+      "gtgd_kl_ty": 208.8,
+      "klgd_kl": 3664631,
+      "turnover": 0.00451,
+      "free_float": 0.4,
+      "free_float_rounded": 0.4,
+      "in_previous_basket": true,
+      "lnst_ty": 5595.8,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 40%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.451%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 3.664.631 cp và GTGD 209 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1260,12 +1324,12 @@
     },
     {
       "symbol": "MWG",
-      "gtvh_rank": 20,
-      "gtvh_ty": 116975.5,
-      "gtvh_f_ty": 87731.7,
-      "gtgd_kl_ty": 486.5,
-      "klgd_kl": 6081952,
-      "turnover": 0.005545,
+      "gtvh_rank": 21,
+      "gtvh_ty": 112854.9,
+      "gtvh_f_ty": 84641.2,
+      "gtgd_kl_ty": 364.6,
+      "klgd_kl": 4617202,
+      "turnover": 0.004308,
       "free_float": 0.75,
       "free_float_rounded": 0.75,
       "in_previous_basket": true,
@@ -1300,7 +1364,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.554%",
+          "message": "Turnover 0.431%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1308,7 +1372,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 6.081.952 cp và GTGD 486 tỷ/phiên",
+          "message": "KLGD 4.617.202 cp và GTGD 365 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1323,17 +1387,17 @@
       ]
     },
     {
-      "symbol": "BSR",
-      "gtvh_rank": 21,
-      "gtvh_ty": 114557.5,
-      "gtvh_f_ty": 9164.6,
-      "gtgd_kl_ty": 309.4,
-      "klgd_kl": 13166094,
-      "turnover": 0.033755,
-      "free_float": 0.08,
-      "free_float_rounded": 0.08,
+      "symbol": "TCX",
+      "gtvh_rank": 22,
+      "gtvh_ty": 110225.8,
+      "gtvh_f_ty": 16533.9,
+      "gtgd_kl_ty": 61.1,
+      "klgd_kl": 1832568,
+      "turnover": 0.003697,
+      "free_float": 0.15,
+      "free_float_rounded": 0.15,
       "in_previous_basket": true,
-      "lnst_ty": 15930.8,
+      "lnst_ty": 2839.5,
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
@@ -1356,7 +1420,7 @@
           "step": "free_float",
           "rule_ref": "3.3.3",
           "passed": true,
-          "message": "Free float 8% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 9.165 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
+          "message": "Free float 15%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1364,7 +1428,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 3.376%",
+          "message": "Turnover 0.370%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1372,7 +1436,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 13.166.094 cp và GTGD 309 tỷ/phiên",
+          "message": "KLGD 1.832.568 cp và GTGD 61 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1388,12 +1452,12 @@
     },
     {
       "symbol": "MSN",
-      "gtvh_rank": 22,
-      "gtvh_ty": 110603.6,
-      "gtvh_f_ty": 66362.1,
-      "gtgd_kl_ty": 440.4,
-      "klgd_kl": 5677414,
-      "turnover": 0.006636,
+      "gtvh_rank": 23,
+      "gtvh_ty": 105859.8,
+      "gtvh_f_ty": 63515.9,
+      "gtgd_kl_ty": 334.5,
+      "klgd_kl": 4521569,
+      "turnover": 0.005267,
       "free_float": 0.6,
       "free_float_rounded": 0.6,
       "in_previous_basket": true,
@@ -1428,7 +1492,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.664%",
+          "message": "Turnover 0.527%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1436,7 +1500,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 5.677.414 cp và GTGD 440 tỷ/phiên",
+          "message": "KLGD 4.521.569 cp và GTGD 335 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1452,12 +1516,12 @@
     },
     {
       "symbol": "VJC",
-      "gtvh_rank": 23,
-      "gtvh_ty": 101384.7,
-      "gtvh_f_ty": 35484.6,
-      "gtgd_kl_ty": 204.2,
-      "klgd_kl": 1554372,
-      "turnover": 0.005756,
+      "gtvh_rank": 24,
+      "gtvh_ty": 102348.1,
+      "gtvh_f_ty": 35821.8,
+      "gtgd_kl_ty": 158.5,
+      "klgd_kl": 1178943,
+      "turnover": 0.004425,
       "free_float": 0.35,
       "free_float_rounded": 0.35,
       "in_previous_basket": true,
@@ -1492,7 +1556,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.576%",
+          "message": "Turnover 0.442%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1500,7 +1564,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 1.554.372 cp và GTGD 204 tỷ/phiên",
+          "message": "KLGD 1.178.943 cp và GTGD 158 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1516,11 +1580,11 @@
     },
     {
       "symbol": "DMX",
-      "gtvh_rank": 24,
-      "gtvh_ty": 99705.6,
+      "gtvh_rank": 25,
+      "gtvh_ty": 94499.8,
       "gtvh_f_ty": null,
-      "gtgd_kl_ty": 36.0,
-      "klgd_kl": 441938,
+      "gtgd_kl_ty": 18.4,
+      "klgd_kl": 236810,
       "turnover": null,
       "free_float": null,
       "free_float_rounded": null,
@@ -1529,7 +1593,7 @@
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "suy từ ngày giao dịch đầu tiên",
-      "niem_yet_thang": 1,
+      "niem_yet_thang": 4,
       "ket_luan": "Không đạt",
       "hose_loai_khoi_vnallshare": false,
       "canh_bao": [
@@ -1540,8 +1604,8 @@
           "step": "eligibility",
           "rule_ref": "3.2",
           "passed": false,
-          "message": "Mới niêm yết 1 tháng, chưa đủ 6 tháng",
-          "shortfall": 5,
+          "message": "Mới niêm yết 4 tháng, chưa đủ 6 tháng",
+          "shortfall": 2,
           "thieu_du_lieu": false
         },
         {
@@ -1563,22 +1627,22 @@
       ]
     },
     {
-      "symbol": "TCX",
-      "gtvh_rank": 25,
-      "gtvh_ty": 95702.7,
-      "gtvh_f_ty": 14355.4,
-      "gtgd_kl_ty": 66.3,
-      "klgd_kl": 1899528,
-      "turnover": 0.00462,
-      "free_float": 0.15,
-      "free_float_rounded": 0.15,
-      "in_previous_basket": true,
-      "lnst_ty": 2839.5,
+      "symbol": "VCK",
+      "gtvh_rank": 26,
+      "gtvh_ty": 73989.7,
+      "gtvh_f_ty": 18497.4,
+      "gtgd_kl_ty": 83.5,
+      "klgd_kl": 2638087,
+      "turnover": 0.004515,
+      "free_float": 0.25,
+      "free_float_rounded": 0.25,
+      "in_previous_basket": false,
+      "lnst_ty": 2339.6,
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
-      "niem_yet_nguon": "suy từ ngày giao dịch đầu tiên",
-      "niem_yet_thang": 11,
-      "ket_luan": "Trong rổ dự kiến",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Dự phòng",
       "hose_loai_khoi_vnallshare": false,
       "canh_bao": [
         "Chưa xác nhận ý kiến kiểm toán"
@@ -1588,7 +1652,7 @@
           "step": "eligibility",
           "rule_ref": "3.2",
           "passed": true,
-          "message": "Đã niêm yết 11 tháng",
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1596,7 +1660,7 @@
           "step": "free_float",
           "rule_ref": "3.3.3",
           "passed": true,
-          "message": "Free float 15%",
+          "message": "Free float 25%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1604,7 +1668,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.462%",
+          "message": "Turnover 0.451%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1612,7 +1676,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 1.899.528 cp và GTGD 66 tỷ/phiên",
+          "message": "KLGD 2.638.087 cp và GTGD 84 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1628,11 +1692,11 @@
     },
     {
       "symbol": "HVN",
-      "gtvh_rank": 26,
-      "gtvh_ty": 81269.7,
+      "gtvh_rank": 27,
+      "gtvh_ty": 71313.6,
       "gtvh_f_ty": null,
-      "gtgd_kl_ty": 29.0,
-      "klgd_kl": 1064532,
+      "gtgd_kl_ty": 23.2,
+      "klgd_kl": 965835,
       "turnover": null,
       "free_float": null,
       "free_float_rounded": null,
@@ -1676,89 +1740,26 @@
       ]
     },
     {
-      "symbol": "VCK",
-      "gtvh_rank": 27,
-      "gtvh_ty": 77453.4,
-      "gtvh_f_ty": 19363.3,
-      "gtgd_kl_ty": 95.9,
-      "klgd_kl": 2946333,
-      "turnover": 0.004953,
-      "free_float": 0.25,
-      "free_float_rounded": 0.25,
-      "in_previous_basket": false,
-      "lnst_ty": 2339.6,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "suy từ ngày giao dịch đầu tiên",
-      "niem_yet_thang": 9,
-      "ket_luan": "Dự phòng",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã niêm yết 9 tháng",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 25%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.495%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 2.946.333 cp và GTGD 96 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "SSI",
+      "symbol": "KSF",
       "gtvh_rank": 28,
-      "gtvh_ty": 71020.2,
-      "gtvh_f_ty": 49714.1,
-      "gtgd_kl_ty": 664.9,
-      "klgd_kl": 26623933,
-      "turnover": 0.013374,
-      "free_float": 0.7,
-      "free_float_rounded": 0.7,
-      "in_previous_basket": true,
-      "lnst_ty": 2509.0,
+      "gtvh_ty": 69525.2,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 6.5,
+      "klgd_kl": 84700,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 4660.9,
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
       "niem_yet_thang": null,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
+      "ket_luan": "HOSE loại khỏi VNAllshare",
+      "hose_loai_khoi_vnallshare": true,
       "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
+        "Chưa xác nhận ý kiến kiểm toán",
+        "Chưa xác nhận được thời gian niêm yết trên HOSE; mã không có trong công bố VNAllshare gần nhất nên có thể mới chuyển sàn (vd. từ UPCoM sang HOSE) — cần xác nhận listing_date thủ công trong data/manual.yaml"
       ],
       "screens": [
         {
@@ -1772,32 +1773,16 @@
         {
           "step": "free_float",
           "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 70%",
+          "passed": false,
+          "message": "Không nằm trong danh mục VNAllshare mà HOSE công bố kỳ 07/2026, tức HOSE đã loại ở bước sàng lọc điều kiện tham gia/free float/thanh khoản (Điều 3.2–3.4); lý do cụ thể (cảnh báo, kiểm soát, thanh khoản...) HOSE không nêu trong file này",
           "shortfall": null,
           "thieu_du_lieu": false
         },
         {
           "step": "liquidity",
           "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 1.337%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 26.623.933 cp và GTGD 665 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "passed": false,
+          "message": "Không tính được turnover vì HOSE không công bố free float cho mã này (không nằm trong VNAllshare kỳ 07/2026, đã bị loại ở bước sàng lọc Điều 3.2–3.4)",
           "shortfall": null,
           "thieu_du_lieu": false
         }
@@ -1806,11 +1791,11 @@
     {
       "symbol": "SHB",
       "gtvh_rank": 29,
-      "gtvh_ty": 68183.2,
-      "gtvh_f_ty": 51137.4,
-      "gtgd_kl_ty": 974.4,
-      "klgd_kl": 63619673,
-      "turnover": 0.019055,
+      "gtvh_ty": 65229.8,
+      "gtvh_f_ty": 48922.4,
+      "gtgd_kl_ty": 631.5,
+      "klgd_kl": 48418737,
+      "turnover": 0.012908,
       "free_float": 0.75,
       "free_float_rounded": 0.75,
       "in_previous_basket": true,
@@ -1845,7 +1830,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 1.905%",
+          "message": "Turnover 1.291%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1853,7 +1838,71 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 63.619.673 cp và GTGD 974 tỷ/phiên",
+          "message": "KLGD 48.418.737 cp và GTGD 631 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "SSI",
+      "gtvh_rank": 30,
+      "gtvh_ty": 64278.8,
+      "gtvh_f_ty": 44995.1,
+      "gtgd_kl_ty": 429.3,
+      "klgd_kl": 19277778,
+      "turnover": 0.009541,
+      "free_float": 0.7,
+      "free_float_rounded": 0.7,
+      "in_previous_basket": true,
+      "lnst_ty": 2509.0,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 70%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.954%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 19.277.778 cp và GTGD 429 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1869,12 +1918,12 @@
     },
     {
       "symbol": "VRE",
-      "gtvh_rank": 30,
-      "gtvh_ty": 67776.1,
-      "gtvh_f_ty": 27110.4,
-      "gtgd_kl_ty": 219.3,
-      "klgd_kl": 7336335,
-      "turnover": 0.008089,
+      "gtvh_rank": 31,
+      "gtvh_ty": 61989.2,
+      "gtvh_f_ty": 24795.7,
+      "gtgd_kl_ty": 165.4,
+      "klgd_kl": 5855496,
+      "turnover": 0.006671,
       "free_float": 0.4,
       "free_float_rounded": 0.4,
       "in_previous_basket": true,
@@ -1909,7 +1958,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.809%",
+          "message": "Turnover 0.667%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1917,7 +1966,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 7.336.335 cp và GTGD 219 tỷ/phiên",
+          "message": "KLGD 5.855.496 cp và GTGD 165 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -1932,61 +1981,13 @@
       ]
     },
     {
-      "symbol": "BCM",
-      "gtvh_rank": 31,
-      "gtvh_ty": 58964.4,
-      "gtvh_f_ty": 2358.6,
-      "gtgd_kl_ty": 34.8,
-      "klgd_kl": 591639,
-      "turnover": 0.01474,
-      "free_float": 0.04,
-      "free_float_rounded": 0.04,
-      "in_previous_basket": false,
-      "lnst_ty": 292.1,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Không đạt",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": false,
-          "message": "Free float 4% dưới 10% và vốn hóa free-float 2.359 tỷ chưa đạt ngoại lệ 2.500 tỷ (mã ngoài rổ)",
-          "shortfall": 141425070631.9702,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 1.474%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
       "symbol": "GEE",
       "gtvh_rank": 32,
-      "gtvh_ty": 58470.2,
-      "gtvh_f_ty": 8185.8,
-      "gtgd_kl_ty": 73.6,
-      "klgd_kl": 824352,
-      "turnover": 0.008996,
+      "gtvh_ty": 54280.3,
+      "gtvh_f_ty": 7599.2,
+      "gtgd_kl_ty": 90.3,
+      "klgd_kl": 1057811,
+      "turnover": 0.011889,
       "free_float": 0.14,
       "free_float_rounded": 0.14,
       "in_previous_basket": false,
@@ -2021,7 +2022,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.900%",
+          "message": "Turnover 1.189%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2029,199 +2030,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 824.352 cp và GTGD 74 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "SAB",
-      "gtvh_rank": 33,
-      "gtvh_ty": 56043.8,
-      "gtvh_f_ty": 6164.8,
-      "gtgd_kl_ty": 36.5,
-      "klgd_kl": 836415,
-      "turnover": 0.005918,
-      "free_float": 0.11,
-      "free_float_rounded": 0.11,
-      "in_previous_basket": true,
-      "lnst_ty": 2351.6,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 11%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.592%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 836.415 cp và GTGD 36 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "VPX",
-      "gtvh_rank": 34,
-      "gtvh_ty": 52114.8,
-      "gtvh_f_ty": 10423.0,
-      "gtgd_kl_ty": 33.3,
-      "klgd_kl": 1194915,
-      "turnover": 0.003194,
-      "free_float": 0.2,
-      "free_float_rounded": 0.2,
-      "in_previous_basket": false,
-      "lnst_ty": 2168.6,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "suy từ ngày giao dịch đầu tiên",
-      "niem_yet_thang": 9,
-      "ket_luan": "Dự phòng",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã niêm yết 9 tháng",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 20%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.319%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 1.194.915 cp và GTGD 33 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "SSB",
-      "gtvh_rank": 35,
-      "gtvh_ty": 52045.5,
-      "gtvh_f_ty": 28625.0,
-      "gtgd_kl_ty": 37.4,
-      "klgd_kl": 2410288,
-      "turnover": 0.001307,
-      "free_float": 0.55,
-      "free_float_rounded": 0.55,
-      "in_previous_basket": true,
-      "lnst_ty": 2101.6,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Trong rổ dự kiến",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 55%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.131%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 2.410.288 cp và GTGD 37 tỷ/phiên",
+          "message": "KLGD 1.057.811 cp và GTGD 90 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2237,12 +2046,12 @@
     },
     {
       "symbol": "VIB",
-      "gtvh_rank": 36,
-      "gtvh_ty": 51859.6,
-      "gtvh_f_ty": 28522.8,
-      "gtgd_kl_ty": 115.6,
-      "klgd_kl": 7082214,
-      "turnover": 0.004054,
+      "gtvh_rank": 33,
+      "gtvh_ty": 53131.0,
+      "gtvh_f_ty": 29222.1,
+      "gtgd_kl_ty": 76.1,
+      "klgd_kl": 5277627,
+      "turnover": 0.002605,
       "free_float": 0.55,
       "free_float_rounded": 0.55,
       "in_previous_basket": true,
@@ -2277,7 +2086,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.405%",
+          "message": "Turnover 0.260%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2285,7 +2094,183 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 7.082.214 cp và GTGD 116 tỷ/phiên",
+          "message": "KLGD 5.277.627 cp và GTGD 76 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "HDX",
+      "gtvh_rank": 34,
+      "gtvh_ty": 52976.7,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 457.6,
+      "klgd_kl": 10520200,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 60.6,
+      "lnst_ky": "Năm 2020",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "suy từ ngày giao dịch đầu tiên",
+      "niem_yet_thang": 0,
+      "ket_luan": "Không đạt",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": false,
+          "message": "Mới niêm yết 0 tháng, chưa đủ 6 tháng",
+          "shortfall": 6,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Thiếu dữ liệu free float — cần cập nhật thủ công",
+          "shortfall": null,
+          "thieu_du_lieu": true
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": false,
+          "message": "Không tính được turnover do thiếu dữ liệu free float — cần cập nhật thủ công",
+          "shortfall": null,
+          "thieu_du_lieu": true
+        }
+      ]
+    },
+    {
+      "symbol": "SSB",
+      "gtvh_rank": 35,
+      "gtvh_ty": 52808.8,
+      "gtvh_f_ty": 29044.9,
+      "gtgd_kl_ty": 33.4,
+      "klgd_kl": 2180324,
+      "turnover": 0.00115,
+      "free_float": 0.55,
+      "free_float_rounded": 0.55,
+      "in_previous_basket": true,
+      "lnst_ty": 2101.6,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 55%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.115%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 2.180.324 cp và GTGD 33 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "SAB",
+      "gtvh_rank": 36,
+      "gtvh_ty": 52664.8,
+      "gtvh_f_ty": 5793.1,
+      "gtgd_kl_ty": 30.6,
+      "klgd_kl": 748685,
+      "turnover": 0.005285,
+      "free_float": 0.11,
+      "free_float_rounded": 0.11,
+      "in_previous_basket": true,
+      "lnst_ty": 2351.6,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 11%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.528%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 748.685 cp và GTGD 31 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2302,11 +2287,11 @@
     {
       "symbol": "PLX",
       "gtvh_rank": 37,
-      "gtvh_ty": 49877.6,
-      "gtvh_f_ty": 4987.8,
-      "gtgd_kl_ty": 166.3,
-      "klgd_kl": 3912208,
-      "turnover": 0.033341,
+      "gtvh_ty": 49853.6,
+      "gtvh_f_ty": 4985.4,
+      "gtgd_kl_ty": 178.5,
+      "klgd_kl": 4205297,
+      "turnover": 0.035809,
       "free_float": 0.1,
       "free_float_rounded": 0.1,
       "in_previous_basket": false,
@@ -2341,7 +2326,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 3.334%",
+          "message": "Turnover 3.581%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2349,71 +2334,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 3.912.208 cp và GTGD 166 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "VIX",
-      "gtvh_rank": 38,
-      "gtvh_ty": 48196.7,
-      "gtvh_f_ty": 48196.7,
-      "gtgd_kl_ty": 776.6,
-      "klgd_kl": 39262221,
-      "turnover": 0.016112,
-      "free_float": 1.0,
-      "free_float_rounded": 1.0,
-      "in_previous_basket": false,
-      "lnst_ty": 214.3,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Dự phòng",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 100%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 1.611%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 39.262.221 cp và GTGD 777 tỷ/phiên",
+          "message": "KLGD 4.205.297 cp và GTGD 179 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2429,12 +2350,12 @@
     },
     {
       "symbol": "BVH",
-      "gtvh_rank": 39,
-      "gtvh_ty": 47710.2,
-      "gtvh_f_ty": 4771.0,
-      "gtgd_kl_ty": 39.3,
-      "klgd_kl": 586248,
-      "turnover": 0.008241,
+      "gtvh_rank": 38,
+      "gtvh_ty": 49389.9,
+      "gtvh_f_ty": 4939.0,
+      "gtgd_kl_ty": 44.8,
+      "klgd_kl": 665912,
+      "turnover": 0.009072,
       "free_float": 0.1,
       "free_float_rounded": 0.1,
       "in_previous_basket": false,
@@ -2443,7 +2364,7 @@
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
       "niem_yet_thang": null,
-      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "ket_luan": "Dự phòng",
       "hose_loai_khoi_vnallshare": false,
       "canh_bao": [
         "Chưa xác nhận ý kiến kiểm toán"
@@ -2469,7 +2390,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.824%",
+          "message": "Turnover 0.907%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2477,7 +2398,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 586.248 cp và GTGD 39 tỷ/phiên",
+          "message": "KLGD 665.912 cp và GTGD 45 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2492,13 +2413,181 @@
       ]
     },
     {
-      "symbol": "TPB",
+      "symbol": "VPX",
+      "gtvh_rank": 39,
+      "gtvh_ty": 49155.3,
+      "gtvh_f_ty": 9831.1,
+      "gtgd_kl_ty": 18.6,
+      "klgd_kl": 991069,
+      "turnover": 0.001887,
+      "free_float": 0.2,
+      "free_float_rounded": 0.2,
+      "in_previous_basket": false,
+      "lnst_ty": 2168.6,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Không đạt",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 20%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.189%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.b",
+          "passed": false,
+          "message": "GTGD khớp lệnh 19 tỷ/phiên, thiếu 11 tỷ so với ngưỡng 30 tỷ",
+          "shortfall": 11448863788.892693,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "MSB",
       "gtvh_rank": 40,
-      "gtvh_ty": 45849.4,
-      "gtvh_f_ty": 25217.2,
-      "gtgd_kl_ty": 215.6,
-      "klgd_kl": 12221329,
-      "turnover": 0.008551,
+      "gtvh_ty": 44218.2,
+      "gtvh_f_ty": 30952.7,
+      "gtgd_kl_ty": 85.1,
+      "klgd_kl": 7274305,
+      "turnover": 0.00275,
+      "free_float": 0.7,
+      "free_float_rounded": 0.7,
+      "in_previous_basket": false,
+      "lnst_ty": 2764.8,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Dự phòng",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 70%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.275%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 7.274.305 cp và GTGD 85 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "BCM",
+      "gtvh_rank": 41,
+      "gtvh_ty": 43906.6,
+      "gtvh_f_ty": 1756.3,
+      "gtgd_kl_ty": 30.8,
+      "klgd_kl": 649736,
+      "turnover": 0.017557,
+      "free_float": 0.04,
+      "free_float_rounded": 0.04,
+      "in_previous_basket": false,
+      "lnst_ty": 292.1,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Không đạt",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Free float 4% dưới 10% và vốn hóa free-float 1.756 tỷ chưa đạt ngoại lệ 2.500 tỷ (mã ngoài rổ)",
+          "shortfall": 743736661818.1819,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.756%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "TPB",
+      "gtvh_rank": 42,
+      "gtvh_ty": 41719.2,
+      "gtvh_f_ty": 22945.6,
+      "gtgd_kl_ty": 108.8,
+      "klgd_kl": 8324281,
+      "turnover": 0.00474,
       "free_float": 0.55,
       "free_float_rounded": 0.55,
       "in_previous_basket": false,
@@ -2533,7 +2622,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.855%",
+          "message": "Turnover 0.474%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2541,71 +2630,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 12.221.329 cp và GTGD 216 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "EIB",
-      "gtvh_rank": 41,
-      "gtvh_ty": 40666.4,
-      "gtvh_f_ty": 32533.1,
-      "gtgd_kl_ty": 179.0,
-      "klgd_kl": 7819582,
-      "turnover": 0.005501,
-      "free_float": 0.8,
-      "free_float_rounded": 0.8,
-      "in_previous_basket": false,
-      "lnst_ty": 519.7,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Đạt tiêu chí, ngoài rổ",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 80%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.550%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 7.819.582 cp và GTGD 179 tỷ/phiên",
+          "message": "KLGD 8.324.281 cp và GTGD 109 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2621,12 +2646,12 @@
     },
     {
       "symbol": "POW",
-      "gtvh_rank": 42,
-      "gtvh_ty": 40429.1,
-      "gtvh_f_ty": 8085.8,
-      "gtgd_kl_ty": 135.5,
-      "klgd_kl": 10118779,
-      "turnover": 0.016763,
+      "gtvh_rank": 43,
+      "gtvh_ty": 40986.7,
+      "gtvh_f_ty": 8197.3,
+      "gtgd_kl_ty": 126.1,
+      "klgd_kl": 9275173,
+      "turnover": 0.015386,
       "free_float": 0.2,
       "free_float_rounded": 0.2,
       "in_previous_basket": false,
@@ -2661,7 +2686,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 1.676%",
+          "message": "Turnover 1.539%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2669,7 +2694,184 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 10.118.779 cp và GTGD 136 tỷ/phiên",
+          "message": "KLGD 9.275.173 cp và GTGD 126 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VIX",
+      "gtvh_rank": 44,
+      "gtvh_ty": 38301.7,
+      "gtvh_f_ty": 38301.7,
+      "gtgd_kl_ty": 535.0,
+      "klgd_kl": 34420431,
+      "turnover": 0.013968,
+      "free_float": 1.0,
+      "free_float_rounded": 1.0,
+      "in_previous_basket": false,
+      "lnst_ty": 214.3,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 100%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.397%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 34.420.431 cp và GTGD 535 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "NVB",
+      "gtvh_rank": 45,
+      "gtvh_ty": 37717.9,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 8.6,
+      "klgd_kl": 605123,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 726.7,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "HOSE loại khỏi VNAllshare",
+      "hose_loai_khoi_vnallshare": true,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán",
+        "Chưa xác nhận được thời gian niêm yết trên HOSE; mã không có trong công bố VNAllshare gần nhất nên có thể mới chuyển sàn (vd. từ UPCoM sang HOSE) — cần xác nhận listing_date thủ công trong data/manual.yaml"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Không nằm trong danh mục VNAllshare mà HOSE công bố kỳ 07/2026, tức HOSE đã loại ở bước sàng lọc điều kiện tham gia/free float/thanh khoản (Điều 3.2–3.4); lý do cụ thể (cảnh báo, kiểm soát, thanh khoản...) HOSE không nêu trong file này",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": false,
+          "message": "Không tính được turnover vì HOSE không công bố free float cho mã này (không nằm trong VNAllshare kỳ 07/2026, đã bị loại ở bước sàng lọc Điều 3.2–3.4)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "EIB",
+      "gtvh_rank": 46,
+      "gtvh_ty": 36063.6,
+      "gtvh_f_ty": 28850.9,
+      "gtgd_kl_ty": 126.9,
+      "klgd_kl": 6219388,
+      "turnover": 0.004398,
+      "free_float": 0.8,
+      "free_float_rounded": 0.8,
+      "in_previous_basket": false,
+      "lnst_ty": 519.7,
+      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 80%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.440%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 6.219.388 cp và GTGD 127 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2685,12 +2887,12 @@
     },
     {
       "symbol": "GEX",
-      "gtvh_rank": 43,
-      "gtvh_ty": 38493.7,
-      "gtvh_f_ty": 26945.6,
-      "gtgd_kl_ty": 306.9,
-      "klgd_kl": 10215738,
-      "turnover": 0.011391,
+      "gtvh_rank": 47,
+      "gtvh_ty": 33227.4,
+      "gtvh_f_ty": 23259.2,
+      "gtgd_kl_ty": 241.8,
+      "klgd_kl": 9214323,
+      "turnover": 0.010398,
       "free_float": 0.7,
       "free_float_rounded": 0.7,
       "in_previous_basket": false,
@@ -2725,7 +2927,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 1.139%",
+          "message": "Turnover 1.040%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2733,7 +2935,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 10.215.738 cp và GTGD 307 tỷ/phiên",
+          "message": "KLGD 9.214.323 cp và GTGD 242 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2748,17 +2950,17 @@
       ]
     },
     {
-      "symbol": "MSB",
-      "gtvh_rank": 44,
-      "gtvh_ty": 35374.9,
-      "gtvh_f_ty": 24762.4,
-      "gtgd_kl_ty": 107.1,
-      "klgd_kl": 9227649,
-      "turnover": 0.004326,
-      "free_float": 0.7,
-      "free_float_rounded": 0.7,
+      "symbol": "GMD",
+      "gtvh_rank": 48,
+      "gtvh_ty": 32134.1,
+      "gtvh_f_ty": 30527.4,
+      "gtgd_kl_ty": 67.4,
+      "klgd_kl": 1372458,
+      "turnover": 0.002208,
+      "free_float": 0.95,
+      "free_float_rounded": 0.95,
       "in_previous_basket": false,
-      "lnst_ty": 2764.8,
+      "lnst_ty": 1658.4,
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
@@ -2781,7 +2983,7 @@
           "step": "free_float",
           "rule_ref": "3.3.3",
           "passed": true,
-          "message": "Free float 70%",
+          "message": "Free float 95%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2789,7 +2991,7 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.433%",
+          "message": "Turnover 0.221%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2797,7 +2999,7 @@
           "step": "vn30_liquidity",
           "rule_ref": "4.3.1.a-b",
           "passed": true,
-          "message": "KLGD 9.227.649 cp và GTGD 107 tỷ/phiên",
+          "message": "KLGD 1.372.458 cp và GTGD 67 tỷ/phiên",
           "shortfall": null,
           "thieu_du_lieu": false
         },
@@ -2812,73 +3014,26 @@
       ]
     },
     {
-      "symbol": "LPS",
-      "gtvh_rank": 45,
-      "gtvh_ty": 34732.1,
+      "symbol": "THD",
+      "gtvh_rank": 49,
+      "gtvh_ty": 31987.2,
       "gtvh_f_ty": null,
-      "gtgd_kl_ty": 21.8,
-      "klgd_kl": 903700,
+      "gtgd_kl_ty": 1.2,
+      "klgd_kl": 14104,
       "turnover": null,
       "free_float": null,
       "free_float_rounded": null,
       "in_previous_basket": false,
-      "lnst_ty": 574.7,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "suy từ ngày giao dịch đầu tiên",
-      "niem_yet_thang": 1,
-      "ket_luan": "Không đạt",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": false,
-          "message": "Mới niêm yết 1 tháng, chưa đủ 6 tháng",
-          "shortfall": 5,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": false,
-          "message": "Thiếu dữ liệu free float — cần cập nhật thủ công",
-          "shortfall": null,
-          "thieu_du_lieu": true
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": false,
-          "message": "Không tính được turnover do thiếu dữ liệu free float — cần cập nhật thủ công",
-          "shortfall": null,
-          "thieu_du_lieu": true
-        }
-      ]
-    },
-    {
-      "symbol": "REE",
-      "gtvh_rank": 46,
-      "gtvh_ty": 32780.2,
-      "gtvh_f_ty": 11473.1,
-      "gtgd_kl_ty": 31.0,
-      "klgd_kl": 569725,
-      "turnover": 0.0027,
-      "free_float": 0.35,
-      "free_float_rounded": 0.35,
-      "in_previous_basket": false,
-      "lnst_ty": 1345.5,
+      "lnst_ty": 101.3,
       "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
       "niem_yet_thang": null,
-      "ket_luan": "Đạt tiêu chí, ngoài rổ",
-      "hose_loai_khoi_vnallshare": false,
+      "ket_luan": "HOSE loại khỏi VNAllshare",
+      "hose_loai_khoi_vnallshare": true,
       "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
+        "Chưa xác nhận ý kiến kiểm toán",
+        "Chưa xác nhận được thời gian niêm yết trên HOSE; mã không có trong công bố VNAllshare gần nhất nên có thể mới chuyển sàn (vd. từ UPCoM sang HOSE) — cần xác nhận listing_date thủ công trong data/manual.yaml"
       ],
       "screens": [
         {
@@ -2892,32 +3047,16 @@
         {
           "step": "free_float",
           "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 35%",
+          "passed": false,
+          "message": "Không nằm trong danh mục VNAllshare mà HOSE công bố kỳ 07/2026, tức HOSE đã loại ở bước sàng lọc điều kiện tham gia/free float/thanh khoản (Điều 3.2–3.4); lý do cụ thể (cảnh báo, kiểm soát, thanh khoản...) HOSE không nêu trong file này",
           "shortfall": null,
           "thieu_du_lieu": false
         },
         {
           "step": "liquidity",
           "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.270%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 569.725 cp và GTGD 31 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "passed": false,
+          "message": "Không tính được turnover vì HOSE không công bố free float cho mã này (không nằm trong VNAllshare kỳ 07/2026, đã bị loại ở bước sàng lọc Điều 3.2–3.4)",
           "shortfall": null,
           "thieu_du_lieu": false
         }
@@ -2925,12 +3064,12 @@
     },
     {
       "symbol": "OCB",
-      "gtvh_rank": 47,
-      "gtvh_ty": 32238.0,
-      "gtvh_f_ty": 9671.4,
-      "gtgd_kl_ty": 32.0,
-      "klgd_kl": 2914404,
-      "turnover": 0.003311,
+      "gtvh_rank": 50,
+      "gtvh_ty": 31540.5,
+      "gtvh_f_ty": 9462.1,
+      "gtgd_kl_ty": 18.2,
+      "klgd_kl": 1760850,
+      "turnover": 0.001923,
       "free_float": 0.3,
       "free_float_rounded": 0.3,
       "in_previous_basket": false,
@@ -2939,7 +3078,7 @@
       "lnst_nguon": "tự động",
       "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
       "niem_yet_thang": null,
-      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "ket_luan": "Không đạt",
       "hose_loai_khoi_vnallshare": false,
       "canh_bao": [
         "Chưa xác nhận ý kiến kiểm toán"
@@ -2965,216 +3104,16 @@
           "step": "liquidity",
           "rule_ref": "3.4",
           "passed": true,
-          "message": "Turnover 0.331%",
+          "message": "Turnover 0.192%",
           "shortfall": null,
           "thieu_du_lieu": false
         },
         {
           "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 2.914.404 cp và GTGD 32 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "NVL",
-      "gtvh_rank": 48,
-      "gtvh_ty": 32078.8,
-      "gtvh_f_ty": 17643.3,
-      "gtgd_kl_ty": 196.6,
-      "klgd_kl": 14068879,
-      "turnover": 0.011144,
-      "free_float": 0.55,
-      "free_float_rounded": 0.55,
-      "in_previous_basket": false,
-      "lnst_ty": 1870.0,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Đạt tiêu chí, ngoài rổ",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 55%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 1.114%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 14.068.879 cp và GTGD 197 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "PNJ",
-      "gtvh_rank": 49,
-      "gtvh_ty": 30801.9,
-      "gtvh_f_ty": 27721.7,
-      "gtgd_kl_ty": 95.0,
-      "klgd_kl": 1914863,
-      "turnover": 0.003428,
-      "free_float": 0.9,
-      "free_float_rounded": 0.9,
-      "in_previous_basket": false,
-      "lnst_ty": 728.5,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Đạt tiêu chí, ngoài rổ",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 90%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.343%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 1.914.863 cp và GTGD 95 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        }
-      ]
-    },
-    {
-      "symbol": "KBC",
-      "gtvh_rank": 50,
-      "gtvh_ty": 30691.8,
-      "gtvh_f_ty": 19949.6,
-      "gtgd_kl_ty": 135.5,
-      "klgd_kl": 3843539,
-      "turnover": 0.006791,
-      "free_float": 0.65,
-      "free_float_rounded": 0.65,
-      "in_previous_basket": false,
-      "lnst_ty": 231.3,
-      "lnst_ky": "Bán niên 2026 (cộng từ báo cáo quý 1+2, không phải bản soát xét bán niên chính thức)",
-      "lnst_nguon": "tự động",
-      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
-      "niem_yet_thang": null,
-      "ket_luan": "Đạt tiêu chí, ngoài rổ",
-      "hose_loai_khoi_vnallshare": false,
-      "canh_bao": [
-        "Chưa xác nhận ý kiến kiểm toán"
-      ],
-      "screens": [
-        {
-          "step": "eligibility",
-          "rule_ref": "3.2",
-          "passed": true,
-          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "free_float",
-          "rule_ref": "3.3.3",
-          "passed": true,
-          "message": "Free float 65%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "liquidity",
-          "rule_ref": "3.4",
-          "passed": true,
-          "message": "Turnover 0.679%",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "vn30_liquidity",
-          "rule_ref": "4.3.1.a-b",
-          "passed": true,
-          "message": "KLGD 3.843.539 cp và GTGD 135 tỷ/phiên",
-          "shortfall": null,
-          "thieu_du_lieu": false
-        },
-        {
-          "step": "profit",
-          "rule_ref": "4.3.1.d",
-          "passed": true,
-          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
-          "shortfall": null,
+          "rule_ref": "4.3.1.b",
+          "passed": false,
+          "message": "GTGD khớp lệnh 18 tỷ/phiên, thiếu 12 tỷ so với ngưỡng 30 tỷ",
+          "shortfall": 11803403603.356926,
           "thieu_du_lieu": false
         }
       ]
@@ -3231,6 +3170,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 1,
         "gtgd_kl_ty": 671.8
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 1,
+        "gtgd_kl_ty": 771.9
       }
     ],
     "VCB": [
@@ -3278,6 +3222,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 2,
         "gtgd_kl_ty": 379.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 3,
+        "gtgd_kl_ty": 346.2
       }
     ],
     "VHM": [
@@ -3325,6 +3274,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 3,
         "gtgd_kl_ty": 357.5
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 2,
+        "gtgd_kl_ty": 397.3
       }
     ],
     "BID": [
@@ -3372,6 +3326,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 4,
         "gtgd_kl_ty": 223.0
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 4,
+        "gtgd_kl_ty": 174.4
       }
     ],
     "CTG": [
@@ -3419,6 +3378,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 5,
         "gtgd_kl_ty": 324.7
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 5,
+        "gtgd_kl_ty": 293.2
       }
     ],
     "TCB": [
@@ -3466,6 +3430,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 6,
         "gtgd_kl_ty": 450.9
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 6,
+        "gtgd_kl_ty": 263.7
       }
     ],
     "VPB": [
@@ -3513,6 +3482,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 10,
         "gtgd_kl_ty": 495.5
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 7,
+        "gtgd_kl_ty": 351.1
       }
     ],
     "HPG": [
@@ -3560,6 +3534,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 7,
         "gtgd_kl_ty": 807.0
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 9,
+        "gtgd_kl_ty": 550.7
       }
     ],
     "GAS": [
@@ -3607,6 +3586,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 8,
         "gtgd_kl_ty": 136.8
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 8,
+        "gtgd_kl_ty": 152.0
       }
     ],
     "MCH": [
@@ -3654,6 +3638,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 9,
         "gtgd_kl_ty": 50.1
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 11,
+        "gtgd_kl_ty": 45.5
       }
     ],
     "MBB": [
@@ -3701,6 +3690,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 11,
         "gtgd_kl_ty": 435.9
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 10,
+        "gtgd_kl_ty": 313.8
       }
     ],
     "VPL": [
@@ -3748,6 +3742,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 12,
         "gtgd_kl_ty": 57.9
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 12,
+        "gtgd_kl_ty": 63.5
       }
     ],
     "FPT": [
@@ -3795,6 +3794,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 14,
         "gtgd_kl_ty": 628.0
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 19,
+        "gtgd_kl_ty": 557.9
       }
     ],
     "LPB": [
@@ -3842,6 +3846,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 13,
         "gtgd_kl_ty": 96.8
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 14,
+        "gtgd_kl_ty": 80.2
       }
     ],
     "HDB": [
@@ -3889,6 +3898,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 15,
         "gtgd_kl_ty": 344.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 13,
+        "gtgd_kl_ty": 277.4
       }
     ],
     "GVR": [
@@ -3936,6 +3950,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 16,
         "gtgd_kl_ty": 110.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 17,
+        "gtgd_kl_ty": 103.5
       }
     ],
     "ACB": [
@@ -3983,6 +4002,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 17,
         "gtgd_kl_ty": 283.4
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 18,
+        "gtgd_kl_ty": 236.3
       }
     ],
     "VNM": [
@@ -4030,6 +4054,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 18,
         "gtgd_kl_ty": 258.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 20,
+        "gtgd_kl_ty": 208.8
       }
     ],
     "STB": [
@@ -4077,6 +4106,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 19,
         "gtgd_kl_ty": 441.4
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 16,
+        "gtgd_kl_ty": 404.7
       }
     ],
     "MWG": [
@@ -4124,6 +4158,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 20,
         "gtgd_kl_ty": 486.5
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 21,
+        "gtgd_kl_ty": 364.6
       }
     ],
     "TCX": [
@@ -4171,6 +4210,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 25,
         "gtgd_kl_ty": 66.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 22,
+        "gtgd_kl_ty": 61.1
       }
     ],
     "MSN": [
@@ -4218,6 +4262,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 22,
         "gtgd_kl_ty": 440.4
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 23,
+        "gtgd_kl_ty": 334.5
       }
     ],
     "BSR": [
@@ -4265,6 +4314,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 21,
         "gtgd_kl_ty": 309.4
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 15,
+        "gtgd_kl_ty": 332.3
       }
     ],
     "DMX": [
@@ -4312,6 +4366,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 24,
         "gtgd_kl_ty": 36.0
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 25,
+        "gtgd_kl_ty": 18.4
       }
     ],
     "VJC": [
@@ -4359,6 +4418,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 23,
         "gtgd_kl_ty": 204.2
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 24,
+        "gtgd_kl_ty": 158.5
       }
     ],
     "HVN": [
@@ -4406,6 +4470,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 26,
         "gtgd_kl_ty": 29.0
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 27,
+        "gtgd_kl_ty": 23.2
       }
     ],
     "VCK": [
@@ -4453,6 +4522,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 27,
         "gtgd_kl_ty": 95.9
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 26,
+        "gtgd_kl_ty": 83.5
       }
     ],
     "SHB": [
@@ -4500,6 +4574,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 29,
         "gtgd_kl_ty": 974.4
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 29,
+        "gtgd_kl_ty": 631.5
       }
     ],
     "VRE": [
@@ -4547,6 +4626,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 30,
         "gtgd_kl_ty": 219.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 31,
+        "gtgd_kl_ty": 165.4
       }
     ],
     "BCM": [
@@ -4594,6 +4678,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 31,
         "gtgd_kl_ty": 34.8
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 41,
+        "gtgd_kl_ty": 30.8
       }
     ],
     "SSI": [
@@ -4636,6 +4725,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 28,
         "gtgd_kl_ty": 664.9
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 30,
+        "gtgd_kl_ty": 429.3
       }
     ],
     "GEE": [
@@ -4683,6 +4777,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 32,
         "gtgd_kl_ty": 73.6
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 32,
+        "gtgd_kl_ty": 90.3
       }
     ],
     "VIB": [
@@ -4730,6 +4829,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 36,
         "gtgd_kl_ty": 115.6
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 33,
+        "gtgd_kl_ty": 76.1
       }
     ],
     "SAB": [
@@ -4772,6 +4876,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 33,
         "gtgd_kl_ty": 36.5
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 36,
+        "gtgd_kl_ty": 30.6
       }
     ],
     "VPX": [
@@ -4819,6 +4928,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 34,
         "gtgd_kl_ty": 33.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 39,
+        "gtgd_kl_ty": 18.6
       }
     ],
     "SSB": [
@@ -4866,6 +4980,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 35,
         "gtgd_kl_ty": 37.4
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 35,
+        "gtgd_kl_ty": 33.4
       }
     ],
     "PLX": [
@@ -4913,6 +5032,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 37,
         "gtgd_kl_ty": 166.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 37,
+        "gtgd_kl_ty": 178.5
       }
     ],
     "VIX": [
@@ -4960,6 +5084,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 38,
         "gtgd_kl_ty": 776.6
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 44,
+        "gtgd_kl_ty": 535.0
       }
     ],
     "BVH": [
@@ -5007,6 +5136,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 39,
         "gtgd_kl_ty": 39.3
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 38,
+        "gtgd_kl_ty": 44.8
       }
     ],
     "TPB": [
@@ -5054,6 +5188,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 40,
         "gtgd_kl_ty": 215.6
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 42,
+        "gtgd_kl_ty": 108.8
       }
     ],
     "EIB": [
@@ -5096,6 +5235,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 41,
         "gtgd_kl_ty": 179.0
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 46,
+        "gtgd_kl_ty": 126.9
       }
     ],
     "POW": [
@@ -5143,6 +5287,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 42,
         "gtgd_kl_ty": 135.5
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 43,
+        "gtgd_kl_ty": 126.1
       }
     ],
     "GEX": [
@@ -5190,6 +5339,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 43,
         "gtgd_kl_ty": 306.9
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 47,
+        "gtgd_kl_ty": 241.8
       }
     ],
     "LPS": [
@@ -5284,6 +5438,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 44,
         "gtgd_kl_ty": 107.1
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 40,
+        "gtgd_kl_ty": 85.1
       }
     ],
     "REE": [
@@ -5425,6 +5584,11 @@
         "ngay": "2026-09-24",
         "gtvh_rank": 47,
         "gtgd_kl_ty": 32.0
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 50,
+        "gtgd_kl_ty": 18.2
       }
     ],
     "PNJ": [
@@ -5526,6 +5690,11 @@
         "ngay": "2026-09-18",
         "gtvh_rank": 48,
         "gtgd_kl_ty": 114.2
+      },
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 48,
+        "gtgd_kl_ty": 67.4
       }
     ],
     "KDH": [
@@ -5540,6 +5709,34 @@
         "ngay": "2026-09-18",
         "gtvh_rank": 50,
         "gtgd_kl_ty": 242.5
+      }
+    ],
+    "KSF": [
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 28,
+        "gtgd_kl_ty": 6.5
+      }
+    ],
+    "HDX": [
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 34,
+        "gtgd_kl_ty": 457.6
+      }
+    ],
+    "NVB": [
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 45,
+        "gtgd_kl_ty": 8.6
+      }
+    ],
+    "THD": [
+      {
+        "ngay": "2026-12-31",
+        "gtvh_rank": 49,
+        "gtgd_kl_ty": 1.2
       }
     ]
   },

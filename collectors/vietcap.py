@@ -9,9 +9,11 @@ import requests
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120",
-    "Accept": "application/json",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "en-US,en;q=0.9,vi-VN;q=0.8,vi;q=0.7",
+    "Content-Type": "application/json",
     "Referer": "https://trading.vietcap.com.vn/",
-    "Origin": "https://trading.vietcap.com.vn",
+    "Origin": "https://trading.vietcap.com.vn/",
 }
 TRADING = "https://trading.vietcap.com.vn/api/"
 COMPANY = "https://iq.vietcap.com.vn/api/iq-insight-service/v1/company/"

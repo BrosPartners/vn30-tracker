@@ -1,0 +1,3210 @@
+{
+  "as_of": "2027-01-01",
+  "ky_review": "01/2027",
+  "constituents": [
+    "VIC",
+    "VHM",
+    "VCB",
+    "BID",
+    "CTG",
+    "TCB",
+    "VPB",
+    "GAS",
+    "HPG",
+    "MBB",
+    "MCH",
+    "VPL",
+    "HDB",
+    "LPB",
+    "BSR",
+    "STB",
+    "GVR",
+    "ACB",
+    "FPT",
+    "VNM",
+    "MWG",
+    "TCX",
+    "MSN",
+    "VJC",
+    "SHB",
+    "SSI",
+    "VRE",
+    "VIB",
+    "SSB",
+    "SAB"
+  ],
+  "reserve": [
+    "VCK",
+    "GEE",
+    "PLX",
+    "BVH",
+    "MSB"
+  ],
+  "missing_data": [],
+  "stocks": [
+    {
+      "symbol": "VIC",
+      "gtvh_rank": 1,
+      "gtvh_ty": 1579321.6,
+      "gtvh_f_ty": 473796.5,
+      "gtgd_kl_ty": 765.9,
+      "klgd_kl": 4040781,
+      "turnover": 0.001617,
+      "free_float": 0.3,
+      "free_float_rounded": 0.3,
+      "in_previous_basket": true,
+      "lnst_ty": 11349.9,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 104,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 104 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 30%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.162%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 4.040.781 cp và GTGD 766 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VHM",
+      "gtvh_rank": 2,
+      "gtvh_ty": 521166.2,
+      "gtvh_f_ty": 156349.9,
+      "gtgd_kl_ty": 390.6,
+      "klgd_kl": 6099319,
+      "turnover": 0.002498,
+      "free_float": 0.3,
+      "free_float_rounded": 0.3,
+      "in_previous_basket": true,
+      "lnst_ty": 41895.3,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 92,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 92 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 30%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.250%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 6.099.319 cp và GTGD 391 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VCB",
+      "gtvh_rank": 3,
+      "gtvh_ty": 489558.6,
+      "gtvh_f_ty": 53851.5,
+      "gtgd_kl_ty": 345.8,
+      "klgd_kl": 5717270,
+      "turnover": 0.006421,
+      "free_float": 0.11,
+      "free_float_rounded": 0.11,
+      "in_previous_basket": true,
+      "lnst_ty": 35211.4,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 123,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 123 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 11%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.642%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 5.717.270 cp và GTGD 346 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "BID",
+      "gtvh_rank": 4,
+      "gtvh_ty": 287661.5,
+      "gtvh_f_ty": 17259.7,
+      "gtgd_kl_ty": 176.3,
+      "klgd_kl": 5367025,
+      "turnover": 0.010217,
+      "free_float": 0.06,
+      "free_float_rounded": 0.06,
+      "in_previous_basket": true,
+      "lnst_ty": 29904.3,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 6% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 17.260 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.022%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 5.367.025 cp và GTGD 176 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "CTG",
+      "gtvh_rank": 5,
+      "gtvh_ty": 255711.4,
+      "gtvh_f_ty": 38356.7,
+      "gtgd_kl_ty": 292.0,
+      "klgd_kl": 8510352,
+      "turnover": 0.007614,
+      "free_float": 0.15,
+      "free_float_rounded": 0.15,
+      "in_previous_basket": true,
+      "lnst_ty": 34604.5,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 15%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.761%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 8.510.352 cp và GTGD 292 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "TCB",
+      "gtvh_rank": 6,
+      "gtvh_ty": 227299.5,
+      "gtvh_f_ty": 125014.7,
+      "gtgd_kl_ty": 262.8,
+      "klgd_kl": 12240077,
+      "turnover": 0.002102,
+      "free_float": 0.55,
+      "free_float_rounded": 0.55,
+      "in_previous_basket": true,
+      "lnst_ty": 25290.2,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 55%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.210%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 12.240.077 cp và GTGD 263 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VPB",
+      "gtvh_rank": 7,
+      "gtvh_ty": 213116.5,
+      "gtvh_f_ty": 117214.1,
+      "gtgd_kl_ty": 353.4,
+      "klgd_kl": 16402548,
+      "turnover": 0.003015,
+      "free_float": 0.55,
+      "free_float_rounded": 0.55,
+      "in_previous_basket": true,
+      "lnst_ty": 23989.9,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 55%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.301%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 16.402.548 cp và GTGD 353 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "GAS",
+      "gtvh_rank": 8,
+      "gtvh_ty": 195924.0,
+      "gtvh_f_ty": 9796.2,
+      "gtgd_kl_ty": 153.4,
+      "klgd_kl": 1846872,
+      "turnover": 0.015657,
+      "free_float": 0.05,
+      "free_float_rounded": 0.05,
+      "in_previous_basket": true,
+      "lnst_ty": 11414.3,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 176,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 176 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 5% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 9.796 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.566%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 1.846.872 cp và GTGD 153 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "HPG",
+      "gtvh_rank": 9,
+      "gtvh_ty": 190246.3,
+      "gtvh_f_ty": 114147.8,
+      "gtgd_kl_ty": 552.0,
+      "klgd_kl": 23880502,
+      "turnover": 0.004836,
+      "free_float": 0.6,
+      "free_float_rounded": 0.6,
+      "in_previous_basket": true,
+      "lnst_ty": 15453.2,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 60%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.484%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 23.880.502 cp và GTGD 552 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "MBB",
+      "gtvh_rank": 10,
+      "gtvh_ty": 186543.8,
+      "gtvh_f_ty": 93271.9,
+      "gtgd_kl_ty": 309.0,
+      "klgd_kl": 15041557,
+      "turnover": 0.003313,
+      "free_float": 0.5,
+      "free_float_rounded": 0.5,
+      "in_previous_basket": true,
+      "lnst_ty": 26778.9,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 50%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.331%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 15.041.557 cp và GTGD 309 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "MCH",
+      "gtvh_rank": 11,
+      "gtvh_ty": 181546.1,
+      "gtvh_f_ty": 36309.2,
+      "gtgd_kl_ty": 45.5,
+      "klgd_kl": 325795,
+      "turnover": 0.001253,
+      "free_float": 0.2,
+      "free_float_rounded": 0.2,
+      "in_previous_basket": true,
+      "lnst_ty": 6667.2,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 13,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 13 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 20%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.125%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 325.795 cp và GTGD 45 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VPL",
+      "gtvh_rank": 12,
+      "gtvh_ty": 154469.3,
+      "gtvh_f_ty": 23170.4,
+      "gtgd_kl_ty": 63.3,
+      "klgd_kl": 731723,
+      "turnover": 0.002732,
+      "free_float": 0.15,
+      "free_float_rounded": 0.15,
+      "in_previous_basket": true,
+      "lnst_ty": 1101.6,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 15%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.273%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 731.723 cp và GTGD 63 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "HDB",
+      "gtvh_rank": 13,
+      "gtvh_ty": 135644.7,
+      "gtvh_f_ty": 108515.8,
+      "gtgd_kl_ty": 275.7,
+      "klgd_kl": 13098378,
+      "turnover": 0.00254,
+      "free_float": 0.8,
+      "free_float_rounded": 0.8,
+      "in_previous_basket": true,
+      "lnst_ty": 16524.4,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 80%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.254%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 13.098.378 cp và GTGD 276 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "LPB",
+      "gtvh_rank": 14,
+      "gtvh_ty": 129876.3,
+      "gtvh_f_ty": 116888.7,
+      "gtgd_kl_ty": 79.9,
+      "klgd_kl": 1823473,
+      "turnover": 0.000683,
+      "free_float": 0.9,
+      "free_float_rounded": 0.9,
+      "in_previous_basket": true,
+      "lnst_ty": 11422.4,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 90%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.068%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 1.823.473 cp và GTGD 80 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "BSR",
+      "gtvh_rank": 15,
+      "gtvh_ty": 129791.4,
+      "gtvh_f_ty": 10383.3,
+      "gtgd_kl_ty": 332.8,
+      "klgd_kl": 13081546,
+      "turnover": 0.032047,
+      "free_float": 0.08,
+      "free_float_rounded": 0.08,
+      "in_previous_basket": true,
+      "lnst_ty": 5213.6,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 8% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 10.383 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 3.205%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 13.081.546 cp và GTGD 333 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "STB",
+      "gtvh_rank": 16,
+      "gtvh_ty": 128420.6,
+      "gtvh_f_ty": 121999.6,
+      "gtgd_kl_ty": 399.1,
+      "klgd_kl": 6303585,
+      "turnover": 0.003272,
+      "free_float": 0.95,
+      "free_float_rounded": 0.95,
+      "in_previous_basket": true,
+      "lnst_ty": 5939.1,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 95%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.327%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 6.303.585 cp và GTGD 399 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "GVR",
+      "gtvh_rank": 17,
+      "gtvh_ty": 127987.2,
+      "gtvh_f_ty": 5119.5,
+      "gtgd_kl_ty": 103.2,
+      "klgd_kl": 3066043,
+      "turnover": 0.020164,
+      "free_float": 0.04,
+      "free_float_rounded": 0.04,
+      "in_previous_basket": true,
+      "lnst_ty": 5318.6,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "xác nhận thủ công",
+      "niem_yet_thang": 82,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã niêm yết 82 tháng",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 4% dưới 10% nhưng đạt ngoại lệ: vốn hóa free-float 5.119 tỷ ≥ 2.000 tỷ (mã đang trong rổ)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 2.016%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 3.066.043 cp và GTGD 103 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "ACB",
+      "gtvh_rank": 18,
+      "gtvh_ty": 121962.3,
+      "gtvh_f_ty": 103668.0,
+      "gtgd_kl_ty": 235.2,
+      "klgd_kl": 11212213,
+      "turnover": 0.002269,
+      "free_float": 0.85,
+      "free_float_rounded": 0.85,
+      "in_previous_basket": true,
+      "lnst_ty": 15624.7,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 85%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.227%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 11.212.213 cp và GTGD 235 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "FPT",
+      "gtvh_rank": 19,
+      "gtvh_ty": 121317.2,
+      "gtvh_f_ty": 103119.6,
+      "gtgd_kl_ty": 563.7,
+      "klgd_kl": 8360105,
+      "turnover": 0.005466,
+      "free_float": 0.85,
+      "free_float_rounded": 0.85,
+      "in_previous_basket": true,
+      "lnst_ty": 9376.1,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 85%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.547%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 8.360.105 cp và GTGD 564 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VNM",
+      "gtvh_rank": 20,
+      "gtvh_ty": 115767.1,
+      "gtvh_f_ty": 46306.9,
+      "gtgd_kl_ty": 208.6,
+      "klgd_kl": 3660143,
+      "turnover": 0.004505,
+      "free_float": 0.4,
+      "free_float_rounded": 0.4,
+      "in_previous_basket": true,
+      "lnst_ty": 9410.2,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 40%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.451%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 3.660.143 cp và GTGD 209 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "MWG",
+      "gtvh_rank": 21,
+      "gtvh_ty": 112801.6,
+      "gtvh_f_ty": 84601.2,
+      "gtgd_kl_ty": 369.4,
+      "klgd_kl": 4670774,
+      "turnover": 0.004366,
+      "free_float": 0.75,
+      "free_float_rounded": 0.75,
+      "in_previous_basket": true,
+      "lnst_ty": 7033.7,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 75%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.437%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 4.670.774 cp và GTGD 369 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "TCX",
+      "gtvh_rank": 22,
+      "gtvh_ty": 110234.7,
+      "gtvh_f_ty": 16535.2,
+      "gtgd_kl_ty": 61.8,
+      "klgd_kl": 1833913,
+      "turnover": 0.003736,
+      "free_float": 0.15,
+      "free_float_rounded": 0.15,
+      "in_previous_basket": true,
+      "lnst_ty": 5683.3,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 15%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.374%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 1.833.913 cp và GTGD 62 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "MSN",
+      "gtvh_rank": 23,
+      "gtvh_ty": 105840.1,
+      "gtvh_f_ty": 63504.0,
+      "gtgd_kl_ty": 337.3,
+      "klgd_kl": 4557065,
+      "turnover": 0.005312,
+      "free_float": 0.6,
+      "free_float_rounded": 0.6,
+      "in_previous_basket": true,
+      "lnst_ty": 4108.3,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 60%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.531%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 4.557.065 cp và GTGD 337 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VJC",
+      "gtvh_rank": 24,
+      "gtvh_ty": 102319.1,
+      "gtvh_f_ty": 35811.7,
+      "gtgd_kl_ty": 158.6,
+      "klgd_kl": 1178194,
+      "turnover": 0.004429,
+      "free_float": 0.35,
+      "free_float_rounded": 0.35,
+      "in_previous_basket": true,
+      "lnst_ty": 2122.5,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 35%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.443%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 1.178.194 cp và GTGD 159 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "DMX",
+      "gtvh_rank": 25,
+      "gtvh_ty": 94511.0,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 18.4,
+      "klgd_kl": 236810,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 5801.8,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "suy từ ngày giao dịch đầu tiên",
+      "niem_yet_thang": 4,
+      "ket_luan": "Không đạt",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": false,
+          "message": "Mới niêm yết 4 tháng, chưa đủ 6 tháng",
+          "shortfall": 2,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Thiếu dữ liệu free float — cần cập nhật thủ công",
+          "shortfall": null,
+          "thieu_du_lieu": true
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": false,
+          "message": "Không tính được turnover do thiếu dữ liệu free float — cần cập nhật thủ công",
+          "shortfall": null,
+          "thieu_du_lieu": true
+        }
+      ]
+    },
+    {
+      "symbol": "VCK",
+      "gtvh_rank": 26,
+      "gtvh_ty": 73980.4,
+      "gtvh_f_ty": 18495.1,
+      "gtgd_kl_ty": 83.5,
+      "klgd_kl": 2636025,
+      "turnover": 0.004513,
+      "free_float": 0.25,
+      "free_float_rounded": 0.25,
+      "in_previous_basket": false,
+      "lnst_ty": 3578.7,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Dự phòng",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 25%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.451%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 2.636.025 cp và GTGD 83 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "HVN",
+      "gtvh_rank": 27,
+      "gtvh_ty": 71274.3,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 23.4,
+      "klgd_kl": 976754,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 7204.4,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "HOSE loại khỏi VNAllshare",
+      "hose_loai_khoi_vnallshare": true,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán",
+        "Chưa xác nhận được thời gian niêm yết trên HOSE; mã không có trong công bố VNAllshare gần nhất nên có thể mới chuyển sàn (vd. từ UPCoM sang HOSE) — cần xác nhận listing_date thủ công trong data/manual.yaml"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": false,
+          "message": "Đang bị cảnh báo trong 3 tháng gần nhất",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Không nằm trong danh mục VNAllshare mà HOSE công bố kỳ 07/2026, tức HOSE đã loại ở bước sàng lọc điều kiện tham gia/free float/thanh khoản (Điều 3.2–3.4); lý do cụ thể (cảnh báo, kiểm soát, thanh khoản...) HOSE không nêu trong file này",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": false,
+          "message": "Không tính được turnover vì HOSE không công bố free float cho mã này (không nằm trong VNAllshare kỳ 07/2026, đã bị loại ở bước sàng lọc Điều 3.2–3.4)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "KSF",
+      "gtvh_rank": 28,
+      "gtvh_ty": 69554.3,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 6.5,
+      "klgd_kl": 84392,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 8502.1,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "HOSE loại khỏi VNAllshare",
+      "hose_loai_khoi_vnallshare": true,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán",
+        "Chưa xác nhận được thời gian niêm yết trên HOSE; mã không có trong công bố VNAllshare gần nhất nên có thể mới chuyển sàn (vd. từ UPCoM sang HOSE) — cần xác nhận listing_date thủ công trong data/manual.yaml"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Không nằm trong danh mục VNAllshare mà HOSE công bố kỳ 07/2026, tức HOSE đã loại ở bước sàng lọc điều kiện tham gia/free float/thanh khoản (Điều 3.2–3.4); lý do cụ thể (cảnh báo, kiểm soát, thanh khoản...) HOSE không nêu trong file này",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": false,
+          "message": "Không tính được turnover vì HOSE không công bố free float cho mã này (không nằm trong VNAllshare kỳ 07/2026, đã bị loại ở bước sàng lọc Điều 3.2–3.4)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "SHB",
+      "gtvh_rank": 29,
+      "gtvh_ty": 65161.6,
+      "gtvh_f_ty": 48871.2,
+      "gtgd_kl_ty": 627.1,
+      "klgd_kl": 48092663,
+      "turnover": 0.012831,
+      "free_float": 0.75,
+      "free_float_rounded": 0.75,
+      "in_previous_basket": true,
+      "lnst_ty": 11960.3,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 75%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.283%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 48.092.663 cp và GTGD 627 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "SSI",
+      "gtvh_rank": 30,
+      "gtvh_ty": 64234.0,
+      "gtvh_f_ty": 44963.8,
+      "gtgd_kl_ty": 426.6,
+      "klgd_kl": 19167122,
+      "turnover": 0.009487,
+      "free_float": 0.7,
+      "free_float_rounded": 0.7,
+      "in_previous_basket": true,
+      "lnst_ty": 4106.1,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 70%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.949%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 19.167.122 cp và GTGD 427 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VRE",
+      "gtvh_rank": 31,
+      "gtvh_ty": 61923.1,
+      "gtvh_f_ty": 24769.3,
+      "gtgd_kl_ty": 165.6,
+      "klgd_kl": 5873262,
+      "turnover": 0.006687,
+      "free_float": 0.4,
+      "free_float_rounded": 0.4,
+      "in_previous_basket": true,
+      "lnst_ty": 6445.9,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 40%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.669%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 5.873.262 cp và GTGD 166 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "HDX",
+      "gtvh_rank": 32,
+      "gtvh_ty": 55899.5,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 934.7,
+      "klgd_kl": 20364100,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 1036.9,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "suy từ ngày giao dịch đầu tiên",
+      "niem_yet_thang": 0,
+      "ket_luan": "Không đạt",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": false,
+          "message": "Mới niêm yết 0 tháng, chưa đủ 6 tháng",
+          "shortfall": 6,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Thiếu dữ liệu free float — cần cập nhật thủ công",
+          "shortfall": null,
+          "thieu_du_lieu": true
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": false,
+          "message": "Không tính được turnover do thiếu dữ liệu free float — cần cập nhật thủ công",
+          "shortfall": null,
+          "thieu_du_lieu": true
+        }
+      ]
+    },
+    {
+      "symbol": "GEE",
+      "gtvh_rank": 33,
+      "gtvh_ty": 54198.2,
+      "gtvh_f_ty": 7587.7,
+      "gtgd_kl_ty": 90.0,
+      "klgd_kl": 1052063,
+      "turnover": 0.011867,
+      "free_float": 0.14,
+      "free_float_rounded": 0.14,
+      "in_previous_basket": false,
+      "lnst_ty": 3257.4,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Dự phòng",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 14%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.187%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 1.052.063 cp và GTGD 90 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VIB",
+      "gtvh_rank": 34,
+      "gtvh_ty": 53115.9,
+      "gtvh_f_ty": 29213.7,
+      "gtgd_kl_ty": 74.9,
+      "klgd_kl": 5204912,
+      "turnover": 0.002565,
+      "free_float": 0.55,
+      "free_float_rounded": 0.55,
+      "in_previous_basket": true,
+      "lnst_ty": 7285.4,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 55%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.256%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 5.204.912 cp và GTGD 75 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "SSB",
+      "gtvh_rank": 35,
+      "gtvh_ty": 52821.3,
+      "gtvh_f_ty": 29051.7,
+      "gtgd_kl_ty": 33.4,
+      "klgd_kl": 2186323,
+      "turnover": 0.001149,
+      "free_float": 0.55,
+      "free_float_rounded": 0.55,
+      "in_previous_basket": true,
+      "lnst_ty": 5509.5,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 55%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.115%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 2.186.323 cp và GTGD 33 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "SAB",
+      "gtvh_rank": 36,
+      "gtvh_ty": 52665.1,
+      "gtvh_f_ty": 5793.2,
+      "gtgd_kl_ty": 30.9,
+      "klgd_kl": 755440,
+      "turnover": 0.00533,
+      "free_float": 0.11,
+      "free_float_rounded": 0.11,
+      "in_previous_basket": true,
+      "lnst_ty": 4423.5,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Trong rổ dự kiến",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 11%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.533%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 755.440 cp và GTGD 31 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "PLX",
+      "gtvh_rank": 37,
+      "gtvh_ty": 49877.2,
+      "gtvh_f_ty": 4987.7,
+      "gtgd_kl_ty": 178.9,
+      "klgd_kl": 4217757,
+      "turnover": 0.035873,
+      "free_float": 0.1,
+      "free_float_rounded": 0.1,
+      "in_previous_basket": false,
+      "lnst_ty": 2675.3,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Dự phòng",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 10%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 3.587%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 4.217.757 cp và GTGD 179 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "BVH",
+      "gtvh_rank": 38,
+      "gtvh_ty": 49424.0,
+      "gtvh_f_ty": 4942.4,
+      "gtgd_kl_ty": 45.1,
+      "klgd_kl": 672541,
+      "turnover": 0.009132,
+      "free_float": 0.1,
+      "free_float_rounded": 0.1,
+      "in_previous_basket": false,
+      "lnst_ty": 2836.6,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Dự phòng",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 10%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.913%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 672.541 cp và GTGD 45 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VPX",
+      "gtvh_rank": 39,
+      "gtvh_ty": 49138.8,
+      "gtvh_f_ty": 9827.8,
+      "gtgd_kl_ty": 19.2,
+      "klgd_kl": 1024611,
+      "turnover": 0.001954,
+      "free_float": 0.2,
+      "free_float_rounded": 0.2,
+      "in_previous_basket": false,
+      "lnst_ty": 3569.1,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Không đạt",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 20%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.195%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.b",
+          "passed": false,
+          "message": "GTGD khớp lệnh 19 tỷ/phiên, thiếu 11 tỷ so với ngưỡng 30 tỷ",
+          "shortfall": 10800527529.435001,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "MSB",
+      "gtvh_rank": 40,
+      "gtvh_ty": 44252.9,
+      "gtvh_f_ty": 30977.1,
+      "gtgd_kl_ty": 85.4,
+      "klgd_kl": 7279010,
+      "turnover": 0.002757,
+      "free_float": 0.7,
+      "free_float_rounded": 0.7,
+      "in_previous_basket": false,
+      "lnst_ty": 5628.5,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Dự phòng",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 70%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.276%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 7.279.010 cp và GTGD 85 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "BCM",
+      "gtvh_rank": 41,
+      "gtvh_ty": 43867.7,
+      "gtvh_f_ty": 1754.7,
+      "gtgd_kl_ty": 30.8,
+      "klgd_kl": 649254,
+      "turnover": 0.017572,
+      "free_float": 0.04,
+      "free_float_rounded": 0.04,
+      "in_previous_basket": false,
+      "lnst_ty": 3500.9,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Không đạt",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Free float 4% dưới 10% và vốn hóa free-float 1.755 tỷ chưa đạt ngoại lệ 2.500 tỷ (mã ngoài rổ)",
+          "shortfall": 745290862214.2856,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.757%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "TPB",
+      "gtvh_rank": 42,
+      "gtvh_ty": 41702.4,
+      "gtvh_f_ty": 22936.3,
+      "gtgd_kl_ty": 108.9,
+      "klgd_kl": 8337465,
+      "turnover": 0.004747,
+      "free_float": 0.55,
+      "free_float_rounded": 0.55,
+      "in_previous_basket": false,
+      "lnst_ty": 7402.0,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 55%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.475%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 8.337.465 cp và GTGD 109 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "POW",
+      "gtvh_rank": 43,
+      "gtvh_ty": 40994.1,
+      "gtvh_f_ty": 8198.8,
+      "gtgd_kl_ty": 126.4,
+      "klgd_kl": 9296942,
+      "turnover": 0.015421,
+      "free_float": 0.2,
+      "free_float_rounded": 0.2,
+      "in_previous_basket": false,
+      "lnst_ty": 2426.7,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 20%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.542%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 9.296.942 cp và GTGD 126 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "VIX",
+      "gtvh_rank": 44,
+      "gtvh_ty": 38257.8,
+      "gtvh_f_ty": 38257.8,
+      "gtgd_kl_ty": 534.8,
+      "klgd_kl": 34572520,
+      "turnover": 0.013978,
+      "free_float": 1.0,
+      "free_float_rounded": 1.0,
+      "in_previous_basket": false,
+      "lnst_ty": 5410.0,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 100%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.398%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 34.572.520 cp và GTGD 535 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "NVB",
+      "gtvh_rank": 45,
+      "gtvh_ty": 37703.1,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 8.6,
+      "klgd_kl": 602123,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 0.1,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "HOSE loại khỏi VNAllshare",
+      "hose_loai_khoi_vnallshare": true,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán",
+        "Chưa xác nhận được thời gian niêm yết trên HOSE; mã không có trong công bố VNAllshare gần nhất nên có thể mới chuyển sàn (vd. từ UPCoM sang HOSE) — cần xác nhận listing_date thủ công trong data/manual.yaml"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Không nằm trong danh mục VNAllshare mà HOSE công bố kỳ 07/2026, tức HOSE đã loại ở bước sàng lọc điều kiện tham gia/free float/thanh khoản (Điều 3.2–3.4); lý do cụ thể (cảnh báo, kiểm soát, thanh khoản...) HOSE không nêu trong file này",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": false,
+          "message": "Không tính được turnover vì HOSE không công bố free float cho mã này (không nằm trong VNAllshare kỳ 07/2026, đã bị loại ở bước sàng lọc Điều 3.2–3.4)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "EIB",
+      "gtvh_rank": 46,
+      "gtvh_ty": 36042.1,
+      "gtvh_f_ty": 28833.7,
+      "gtgd_kl_ty": 126.9,
+      "klgd_kl": 6242431,
+      "turnover": 0.004401,
+      "free_float": 0.8,
+      "free_float_rounded": 0.8,
+      "in_previous_basket": false,
+      "lnst_ty": 1136.9,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 80%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.440%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 6.242.431 cp và GTGD 127 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "GEX",
+      "gtvh_rank": 47,
+      "gtvh_ty": 33209.0,
+      "gtvh_f_ty": 23246.3,
+      "gtgd_kl_ty": 242.2,
+      "klgd_kl": 9231997,
+      "turnover": 0.010417,
+      "free_float": 0.7,
+      "free_float_rounded": 0.7,
+      "in_previous_basket": false,
+      "lnst_ty": 1477.9,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 70%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 1.042%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 9.231.997 cp và GTGD 242 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "GMD",
+      "gtvh_rank": 48,
+      "gtvh_ty": 32165.3,
+      "gtvh_f_ty": 30557.0,
+      "gtgd_kl_ty": 67.1,
+      "klgd_kl": 1363531,
+      "turnover": 0.002195,
+      "free_float": 0.95,
+      "free_float_rounded": 0.95,
+      "in_previous_basket": false,
+      "lnst_ty": 1755.6,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Đạt tiêu chí, ngoài rổ",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 95%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.219%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.a-b",
+          "passed": true,
+          "message": "KLGD 1.363.531 cp và GTGD 67 tỷ/phiên",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "profit",
+          "rule_ref": "4.3.1.d",
+          "passed": true,
+          "message": "Lợi nhuận sau thuế dương, nhưng chưa xác nhận ý kiến kiểm toán",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "THD",
+      "gtvh_rank": 49,
+      "gtvh_ty": 32063.9,
+      "gtvh_f_ty": null,
+      "gtgd_kl_ty": 1.2,
+      "klgd_kl": 14192,
+      "turnover": null,
+      "free_float": null,
+      "free_float_rounded": null,
+      "in_previous_basket": false,
+      "lnst_ty": 100.6,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "HOSE loại khỏi VNAllshare",
+      "hose_loai_khoi_vnallshare": true,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán",
+        "Chưa xác nhận được thời gian niêm yết trên HOSE; mã không có trong công bố VNAllshare gần nhất nên có thể mới chuyển sàn (vd. từ UPCoM sang HOSE) — cần xác nhận listing_date thủ công trong data/manual.yaml"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": false,
+          "message": "Không nằm trong danh mục VNAllshare mà HOSE công bố kỳ 07/2026, tức HOSE đã loại ở bước sàng lọc điều kiện tham gia/free float/thanh khoản (Điều 3.2–3.4); lý do cụ thể (cảnh báo, kiểm soát, thanh khoản...) HOSE không nêu trong file này",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": false,
+          "message": "Không tính được turnover vì HOSE không công bố free float cho mã này (không nằm trong VNAllshare kỳ 07/2026, đã bị loại ở bước sàng lọc Điều 3.2–3.4)",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        }
+      ]
+    },
+    {
+      "symbol": "OCB",
+      "gtvh_rank": 50,
+      "gtvh_ty": 31539.0,
+      "gtvh_f_ty": 9461.7,
+      "gtgd_kl_ty": 18.0,
+      "klgd_kl": 1743292,
+      "turnover": 0.001903,
+      "free_float": 0.3,
+      "free_float_rounded": 0.3,
+      "in_previous_basket": false,
+      "lnst_ty": 4010.1,
+      "lnst_ky": "Năm 2025",
+      "lnst_nguon": "tự động",
+      "niem_yet_nguon": "giao dịch từ trước cửa sổ dữ liệu",
+      "niem_yet_thang": null,
+      "ket_luan": "Không đạt",
+      "hose_loai_khoi_vnallshare": false,
+      "canh_bao": [
+        "Chưa xác nhận ý kiến kiểm toán"
+      ],
+      "screens": [
+        {
+          "step": "eligibility",
+          "rule_ref": "3.2",
+          "passed": true,
+          "message": "Đã giao dịch liên tục từ trước cửa sổ dữ liệu 12 tháng, nên đủ 6 tháng niêm yết",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "free_float",
+          "rule_ref": "3.3.3",
+          "passed": true,
+          "message": "Free float 30%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "liquidity",
+          "rule_ref": "3.4",
+          "passed": true,
+          "message": "Turnover 0.190%",
+          "shortfall": null,
+          "thieu_du_lieu": false
+        },
+        {
+          "step": "vn30_liquidity",
+          "rule_ref": "4.3.1.b",
+          "passed": false,
+          "message": "GTGD khớp lệnh 18 tỷ/phiên, thiếu 12 tỷ so với ngưỡng 30 tỷ",
+          "shortfall": 11991959449.636925,
+          "thieu_du_lieu": false
+        }
+      ]
+    }
+  ],
+  "lich": {
+    "ky": "01/2027",
+    "ngay_chot": "2027-01-20",
+    "ngay_hieu_luc": "2027-02-01"
+  },
+  "lich_su": {},
+  "dinh_nghia": {
+    "cot": [
+      {
+        "khoa": "gtvh_rank",
+        "ten": "Hạng",
+        "rule_ref": "4.3.1.e",
+        "mo_ta": "Thứ hạng theo GTVH giảm dần trên toàn bộ sàn HOSE; đồng hạng thì mã có GTGD khớp lệnh lớn hơn đứng trước."
+      },
+      {
+        "khoa": "gtvh_ty",
+        "ten": "GTVH (tỷ)",
+        "rule_ref": "3.1",
+        "mo_ta": "Giá trị vốn hóa bình quân: lấy vốn hóa của TỪNG PHIÊN (giá đóng cửa × số cổ phiếu lưu hành) trong 12 tháng gần nhất rồi bình quân. Đây KHÔNG phải vốn hóa tại một thời điểm — một mã tăng giá mạnh gần đây vẫn có GTVH thấp cho tới khi mức giá mới đủ thời gian đi vào bình quân."
+      },
+      {
+        "khoa": "gtvh_f_ty",
+        "ten": "GTVH free-float (tỷ)",
+        "rule_ref": "3.3.3",
+        "mo_ta": "GTVH nhân tỷ lệ free float đã làm tròn. Đây là mẫu số của Turnover, và là căn cứ của ngoại lệ cứu mã có free float dưới 10%: được chấp nhận nếu GTVH free-float đạt 2.000 tỷ (mã đang trong rổ) hoặc 2.500 tỷ (mã mới)."
+      },
+      {
+        "khoa": "gtgd_kl_ty",
+        "ten": "GTGD khớp lệnh (tỷ)",
+        "rule_ref": "3.1 + 4.3.1.b",
+        "mo_ta": "Giá trị giao dịch khớp lệnh bình quân một phiên, tính theo cách riêng của HOSE: lấy TRUNG VỊ của từng tháng dương lịch rồi bình quân 12 trung vị đó — nên một tháng ít phiên vẫn có trọng số bằng tháng nhiều phiên, và vài phiên đột biến không kéo được số bình quân lên. Ngưỡng vào danh sách xem xét: từ 30 tỷ một phiên."
+      },
+      {
+        "khoa": "klgd_kl",
+        "ten": "KLGD khớp lệnh",
+        "rule_ref": "3.1 + 4.3.1.a",
+        "mo_ta": "Khối lượng khớp lệnh bình quân một phiên, tính bằng đúng cách trung vị tháng như GTGD. Ngưỡng: từ 300.000 cổ phiếu một phiên. Không đạt bước này là bị loại hẳn, không được xét tiếp bước GTGD."
+      },
+      {
+        "khoa": "turnover",
+        "ten": "Turnover",
+        "rule_ref": "3.4",
+        "mo_ta": "Tỷ lệ quay vòng = GTGD khớp lệnh ÷ GTVH free-float, tức mỗi phiên có bao nhiêu phần cổ phiếu tự do chuyển nhượng được đổi chủ. Ngưỡng: từ 0,05% với mã mới, từ 0,04% với mã đang trong rổ. Số trên trang là CẬN DƯỚI: nguồn dữ liệu chỉ có khớp lệnh, chưa gồm giao dịch thỏa thuận."
+      },
+      {
+        "khoa": "free_float",
+        "ten": "Free float",
+        "rule_ref": "3.3.3 + 3.3.5",
+        "mo_ta": "Tỷ lệ cổ phiếu tự do chuyển nhượng — phần không do nhà nước, cổ đông lớn, người nội bộ hay đối tác chiến lược nắm giữ. Số trên trang lấy NGUYÊN từ công bố chính thức của HOSE, không tự tính lại. HOSE làm tròn LÊN: bội số 1% nếu tỷ lệ tới 15%, bội số 5% nếu cao hơn. Phải đạt 10%, trừ ngoại lệ nêu ở GTVH free-float."
+      }
+    ],
+    "nhan": [
+      {
+        "nhan": "Trong rổ dự kiến",
+        "mo_ta": "Nằm trong 30 mã mà bộ quy tắc chọn ra: top 20 theo GTVH vào thẳng, các suất còn lại lấy trong hạng 21–40 và ưu tiên mã đã có trong rổ kỳ trước."
+      },
+      {
+        "nhan": "Dự phòng",
+        "mo_ta": "Nằm trong 5 mã dự phòng theo thứ tự, dùng khi một mã trong rổ bị loại GIỮA KỲ theo Điều 8 (ví dụ thật: ngày 13/5/2026 BSR — dự phòng số 1 — thay DGC sau khi DGC bị chuyển sang diện kiểm soát)."
+      },
+      {
+        "nhan": "Đạt tiêu chí, ngoài rổ",
+        "mo_ta": "Vượt CẢ các bước sàng lọc nhưng 30 suất đã đầy, hoặc hạng vốn hóa nằm ngoài hạng 40. Đây là nhóm gần rổ nhất — không phải mã trượt tiêu chí."
+      },
+      {
+        "nhan": "Không đạt",
+        "mo_ta": "Trượt ít nhất một tiêu chí THỰC CHẤT: chưa niêm yết đủ 6 tháng, đang ở diện cảnh báo/kiểm soát, free float quá thấp, thanh khoản dưới ngưỡng, hoặc lợi nhuận sau thuế không dương."
+      },
+      {
+        "nhan": "Thiếu dữ liệu",
+        "mo_ta": "Mọi bước mà mã này trượt đều CHỈ vì thiếu dữ liệu đầu vào, không phải vì không đạt tiêu chí — không nên đọc là 'nguy cơ bị loại'. Mã đã có một lý do trượt thực chất thì không xếp vào đây, vì bổ sung dữ liệu cũng không đổi được kết quả."
+      },
+      {
+        "nhan": "HOSE loại khỏi VNAllshare",
+        "mo_ta": "Không có trong danh mục VNAllshare mà HOSE công bố, tức chính HOSE đã loại mã này ở bước sàng lọc Điều 3.2–3.4 (cảnh báo, kiểm soát, thanh khoản...). VN30 luôn là tập con của VNAllshare, nên đây là thông tin chắc chắn, không phải lỗ hổng dữ liệu. Lý do cụ thể HOSE không nêu trong file công bố."
+      }
+    ]
+  },
+  "xap_xi": [
+    "GTGD chưa gồm giao dịch thỏa thuận (nguồn dữ liệu chỉ có khớp lệnh) — turnover ratio là ước tính cận dưới.",
+    "GTVH 12 tháng dùng số cổ phiếu lưu hành hiện tại cho toàn chuỗi giá quá khứ — lệch với mã có phát hành thêm hoặc chia thưởng trong kỳ.",
+    "Ý kiến kiểm toán không đọc được tự động — mã chưa xác nhận hiển thị là 'chưa xác nhận', không mặc định là đạt.",
+    "Ngày niêm yết cho mã không có xác nhận thủ công trong data/manual.yaml được SUY từ ngày giao dịch đầu tiên trong chuỗi giá 12 tháng — cách này không phân biệt được mã mới niêm yết với mã bị tạm ngừng giao dịch dài rồi giao dịch lại trong cửa sổ dữ liệu. Cách suy này còn dùng lịch sử giá của mã trên MỌI sàn (nguồn dữ liệu không phân biệt sàn), nên với cổ phiếu CHUYỂN SÀN (ví dụ từ UPCoM sang HOSE như MCH) thời gian niêm yết trên HOSE sẽ bị tính DÀI HƠN thực tế — những mã như vậy được đối chiếu với danh mục VNAllshare của công bố HOSE gần nhất và đánh dấu cảnh báo riêng ở cấp mã nếu không có mặt trong công bố đó.",
+    "Thứ hạng vốn hóa (GTVH) được tính đầy đủ trên toàn bộ sàn HOSE, nhưng các chỉ tiêu bình quân 12 tháng (GTVH, GTGD khớp lệnh, thanh khoản...) chỉ được tính cho nhóm mã đứng đầu theo vốn hóa HIỆN TẠI (xem rules/thresholds.yaml, vn30.so_ma_lay_lich_su_gia) nhằm giảm số lượt gọi dữ liệu giá lịch sử — mã ngoài nhóm này không được xét vào rổ.",
+    "Lợi nhuận sau thuế (Điều 4.3.1.d) chỉ được lấy cho danh sách xem xét — nhóm mã đứng đầu theo vốn hóa (xem rules/thresholds.yaml, vn30.consideration_list_size) — vì Điều 4.3.1.f chỉ chọn tới hạng 40 nên mã ngoài nhóm này không thể vào rổ. Đây là quyết định phạm vi có ý, không phải lỗ hổng dữ liệu, nên những mã đó KHÔNG bị gắn nhãn 'thiếu dữ liệu'."
+  ],
+  "canh_bao": [],
+  "nguon_quy_tac": "HOSE-Index Ground Rules v4.0 (QĐ 747/QĐ-SGDHCM, 30/12/2024)"
+}
